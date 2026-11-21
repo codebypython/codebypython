@@ -1,0 +1,296 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" role="img" aria-label="Nguyen Trung Kien (@codebypython) - Pixel RGB Cyber-Arcade Engineer HUD">
+  <title>NGUYEN TRUNG KIEN // @CODEBYPYTHON - AI &amp; Software Systems Engineer</title>
+  <style>
+    .txt { font-family: 'JetBrains Mono','Cascadia Mono','Fira Code','Consolas','Courier New',monospace; }
+    @keyframes rgbStroke {
+      0%   { stroke: #FF2A85; }
+      16%  { stroke: #FF8A00; }
+      33%  { stroke: #FFE600; }
+      50%  { stroke: #00F59B; }
+      66%  { stroke: #00D2FF; }
+      83%  { stroke: #8B5CF6; }
+      100% { stroke: #FF2A85; }
+    }
+    @keyframes rgbFill {
+      0%   { fill: #FF2A85; }
+      16%  { fill: #FF8A00; }
+      33%  { fill: #FFE600; }
+      50%  { fill: #00F59B; }
+      66%  { fill: #00D2FF; }
+      83%  { fill: #8B5CF6; }
+      100% { fill: #FF2A85; }
+    }
+    @keyframes borderDash {
+      0%   { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -120; }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.35; }
+    }
+    @keyframes cursorBlink {
+      0%, 49%  { opacity: 1; }
+      50%, 100%{ opacity: 0; }
+    }
+    @keyframes steamRise {
+      0%   { transform: translateY(0px); opacity: 0.85; }
+      50%  { transform: translateY(-4px); opacity: 0.45; }
+      100% { transform: translateY(-8px); opacity: 0.05; }
+    }
+    @keyframes botBlink {
+      0%, 88%, 100% { opacity: 1; }
+      92%, 96%      { opacity: 0.12; }
+    }
+    @keyframes scanSweep {
+      0%   { transform: translateY(0px); opacity: 0.55; }
+      50%  { transform: translateY(36px); opacity: 0.25; }
+      100% { transform: translateY(0px); opacity: 0.55; }
+    }
+    .rgb-border-chase {
+      animation: rgbStroke 7.2s linear infinite, borderDash 4.8s linear infinite;
+    }
+    .rgb-c0 { animation: rgbFill 4.8s linear infinite; animation-delay: 0.0s; }
+    .rgb-c1 { animation: rgbFill 4.8s linear infinite; animation-delay: -0.8s; }
+    .rgb-c2 { animation: rgbFill 4.8s linear infinite; animation-delay: -1.6s; }
+    .rgb-c3 { animation: rgbFill 4.8s linear infinite; animation-delay: -2.4s; }
+    .rgb-c4 { animation: rgbFill 4.8s linear infinite; animation-delay: -3.2s; }
+    .rgb-c5 { animation: rgbFill 4.8s linear infinite; animation-delay: -4.0s; }
+    .fan-p0 { animation: rgbFill 1.2s steps(6, end) infinite; animation-delay: 0.0s; }
+    .fan-p1 { animation: rgbFill 1.2s steps(6, end) infinite; animation-delay: -0.3s; }
+    .fan-p2 { animation: rgbFill 1.2s steps(6, end) infinite; animation-delay: -0.6s; }
+    .fan-p3 { animation: rgbFill 1.2s steps(6, end) infinite; animation-delay: -0.9s; }
+    .led-pulse { animation: pulseGlow 2.2s ease-in-out infinite; }
+    .star-a { animation: pulseGlow 3.1s ease-in-out infinite; }
+    .star-b { animation: pulseGlow 2.4s ease-in-out infinite; animation-delay: -1.1s; }
+    .cursor-blink { animation: cursorBlink 1.0s steps(2, end) infinite; }
+    .steam-1 { animation: steamRise 2.4s ease-in-out infinite; }
+    .steam-2 { animation: steamRise 2.4s ease-in-out infinite; animation-delay: -0.8s; }
+    .steam-3 { animation: steamRise 2.4s ease-in-out infinite; animation-delay: -1.6s; }
+    .bot-eye { animation: botBlink 4.2s steps(2, end) infinite; }
+    .scan-beam { animation: scanSweep 3.6s ease-in-out infinite; }
+  </style>
+  <defs>
+    <pattern id="scan-hero" width="8" height="4" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="8" height="2" fill="#0B0D14" fill-opacity="0.24"/>
+    </pattern>
+    <pattern id="pgrid-hero" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="1" height="1" fill="#2A3656" fill-opacity="0.32"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="880" height="270" fill="#0B0D14"/>
+  <rect x="4" y="4" width="872" height="262" fill="#121624" stroke="#26304D" stroke-width="2"/>
+  <rect x="6" y="6" width="868" height="258" fill="url(#pgrid-hero)"/>
+  <rect x="4" y="4" width="872" height="262" fill="none" stroke="#00D2FF" stroke-width="2" stroke-dasharray="28 32" class="rgb-border-chase"/>
+  <g shape-rendering="crispEdges">
+    <rect x="4" y="4" width="10" height="2" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="4" y="4" width="2" height="10" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="866" y="4" width="10" height="2" fill="#00F59B" class="rgb-c3"/>
+    <rect x="874" y="4" width="2" height="10" fill="#00F59B" class="rgb-c3"/>
+    <rect x="4" y="264" width="10" height="2" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="4" y="256" width="2" height="10" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="866" y="264" width="10" height="2" fill="#FFE600" class="rgb-c2"/>
+    <rect x="874" y="256" width="2" height="10" fill="#FFE600" class="rgb-c2"/>
+    <rect x="24" y="3" width="14" height="2" fill="#FF2A85" class="rgb-c0"/><rect x="24" y="265" width="14" height="2" fill="#00F59B" class="rgb-c3"/><rect x="76" y="3" width="14" height="2" fill="#FF8A00" class="rgb-c1"/><rect x="76" y="265" width="14" height="2" fill="#00D2FF" class="rgb-c4"/><rect x="128" y="3" width="14" height="2" fill="#FFE600" class="rgb-c2"/><rect x="128" y="265" width="14" height="2" fill="#8B5CF6" class="rgb-c5"/><rect x="180" y="3" width="14" height="2" fill="#00F59B" class="rgb-c3"/><rect x="180" y="265" width="14" height="2" fill="#FF2A85" class="rgb-c0"/><rect x="232" y="3" width="14" height="2" fill="#00D2FF" class="rgb-c4"/><rect x="232" y="265" width="14" height="2" fill="#FF8A00" class="rgb-c1"/><rect x="284" y="3" width="14" height="2" fill="#8B5CF6" class="rgb-c5"/><rect x="284" y="265" width="14" height="2" fill="#FFE600" class="rgb-c2"/><rect x="336" y="3" width="14" height="2" fill="#FF2A85" class="rgb-c0"/><rect x="336" y="265" width="14" height="2" fill="#00F59B" class="rgb-c3"/><rect x="388" y="3" width="14" height="2" fill="#FF8A00" class="rgb-c1"/><rect x="388" y="265" width="14" height="2" fill="#00D2FF" class="rgb-c4"/><rect x="440" y="3" width="14" height="2" fill="#FFE600" class="rgb-c2"/><rect x="440" y="265" width="14" height="2" fill="#8B5CF6" class="rgb-c5"/><rect x="492" y="3" width="14" height="2" fill="#00F59B" class="rgb-c3"/><rect x="492" y="265" width="14" height="2" fill="#FF2A85" class="rgb-c0"/><rect x="544" y="3" width="14" height="2" fill="#00D2FF" class="rgb-c4"/><rect x="544" y="265" width="14" height="2" fill="#FF8A00" class="rgb-c1"/><rect x="596" y="3" width="14" height="2" fill="#8B5CF6" class="rgb-c5"/><rect x="596" y="265" width="14" height="2" fill="#FFE600" class="rgb-c2"/><rect x="648" y="3" width="14" height="2" fill="#FF2A85" class="rgb-c0"/><rect x="648" y="265" width="14" height="2" fill="#00F59B" class="rgb-c3"/><rect x="700" y="3" width="14" height="2" fill="#FF8A00" class="rgb-c1"/><rect x="700" y="265" width="14" height="2" fill="#00D2FF" class="rgb-c4"/><rect x="752" y="3" width="14" height="2" fill="#FFE600" class="rgb-c2"/><rect x="752" y="265" width="14" height="2" fill="#8B5CF6" class="rgb-c5"/><rect x="804" y="3" width="14" height="2" fill="#00F59B" class="rgb-c3"/><rect x="804" y="265" width="14" height="2" fill="#FF2A85" class="rgb-c0"/>
+  </g>
+
+  <!-- Left HUD Telemetry & Identity Column -->
+  <g shape-rendering="crispEdges">
+    <rect x="20" y="18" width="524" height="234" fill="#161B2E" stroke="#26304D" stroke-width="1"/>
+    <rect x="20" y="18" width="524" height="24" fill="#0E1322"/>
+    <rect x="20" y="42" width="524" height="1" fill="#26304D"/>
+    <!-- Status Beacon -->
+    <rect x="30" y="26" width="8" height="8" fill="#00F59B" class="led-pulse"/>
+    <rect x="32" y="28" width="4" height="4" fill="#E2FFF5"/>
+    <!-- Right HUD Mode Pills -->
+    <rect x="466" y="26" width="12" height="8" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="482" y="26" width="12" height="8" fill="#FFE600" class="rgb-c2"/>
+    <rect x="498" y="26" width="12" height="8" fill="#00F59B" class="rgb-c3"/>
+    <rect x="514" y="26" width="12" height="8" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="26" y="82" width="78" height="3" fill="#FF2A85" class="rgb-c0"/><rect x="110" y="82" width="78" height="3" fill="#FF8A00" class="rgb-c1"/><rect x="194" y="82" width="78" height="3" fill="#FFE600" class="rgb-c2"/><rect x="278" y="82" width="78" height="3" fill="#00F59B" class="rgb-c3"/><rect x="362" y="82" width="78" height="3" fill="#00D2FF" class="rgb-c4"/><rect x="446" y="82" width="78" height="3" fill="#8B5CF6" class="rgb-c5"/>
+    <rect x="26" y="118" width="116" height="20" fill="#101525" stroke="#00D2FF" stroke-width="1"/><rect x="26" y="118" width="3" height="20" fill="#00D2FF"/><text x="34" y="132" fill="#00D2FF" font-size="9.5" font-weight="700" class="txt">[DUT :: B.ENG IT]</text><rect x="148" y="118" width="122" height="20" fill="#101525" stroke="#FF2A85" stroke-width="1"/><rect x="148" y="118" width="3" height="20" fill="#FF2A85"/><text x="156" y="132" fill="#FF2A85" font-size="9.5" font-weight="700" class="txt">[HYBRID LEGAL RAG]</text><rect x="276" y="118" width="128" height="20" fill="#101525" stroke="#00F59B" stroke-width="1"/><rect x="276" y="118" width="3" height="20" fill="#00F59B"/><text x="284" y="132" fill="#00F59B" font-size="9.5" font-weight="700" class="txt">[MEDICAL VISION AI]</text><rect x="412" y="118" width="104" height="20" fill="#101525" stroke="#FFE600" stroke-width="1"/><rect x="412" y="118" width="3" height="20" fill="#FFE600"/><text x="420" y="132" fill="#FFE600" font-size="9.5" font-weight="700" class="txt">[ZERO-SLOP TDD]</text>
+    <!-- Terminal Prompt Box -->
+    <rect x="26" y="168" width="512" height="76" fill="#080B12" stroke="#283556" stroke-width="1"/>
+    <rect x="26" y="168" width="512" height="18" fill="#111729"/>
+    <rect x="34" y="174" width="6" height="6" fill="#FF2A85"/>
+    <rect x="44" y="174" width="6" height="6" fill="#FFE600"/>
+    <rect x="54" y="174" width="6" height="6" fill="#00F59B"/>
+    <rect x="26" y="168" width="3" height="76" fill="#00F59B" class="rgb-c3"/>
+    <!-- Blinking Terminal Block Cursor -->
+    <rect x="322" y="225" width="8" height="12" fill="#00F59B" class="cursor-blink"/>
+  </g>
+
+  <!-- Crisp Typography Layer -->
+  <text x="46" y="34" fill="#00F59B" font-size="10.5" font-weight="700" letter-spacing="0.6" class="txt">[ONLINE :: DA NANG, VN // DUT]</text>
+  <text x="364" y="34" fill="#8A99B8" font-size="10" font-weight="700" class="txt">SYS.HUD // REV.2026</text>
+
+  <!-- Hero Title with Pixel Shadow -->
+  <text x="28" y="73" fill="#05070C" font-size="20.5" font-weight="800" letter-spacing="0.5" class="txt">NGUYEN TRUNG KIEN // @CODEBYPYTHON</text>
+  <text x="26" y="71" fill="#F8FAFC" font-size="20.5" font-weight="800" letter-spacing="0.5" class="txt">NGUYEN TRUNG KIEN <tspan fill="#00D2FF">//</tspan> <tspan fill="#00F59B">@CODEBYPYTHON</tspan></text>
+
+  <!-- Role Subtitle -->
+  <text x="26" y="105" fill="#CBD5E1" font-size="10.6" font-weight="700" letter-spacing="0.2" class="txt">AI ENGINEERING <tspan fill="#FF2A85">&#8226;</tspan> LEGAL RAG <tspan fill="#FFE600">&#8226;</tspan> MEDICAL VISION <tspan fill="#00F59B">&#8226;</tspan> AGENT INFRASTRUCTURE</text>
+
+  <!-- Architecture Doctrine Readout -->
+  <text x="26" y="156" fill="#8A99B8" font-size="10" font-weight="600" class="txt">DOCTRINE :: DETERMINISTIC EXECUTION // STATELESS SECURITY // STRICT AST-TDD</text>
+
+  <!-- Terminal Output Text -->
+  <text x="68" y="180" fill="#8A99B8" font-size="9.5" font-weight="600" class="txt">tty1 // kien@dut-ai-workstation:~/systems</text>
+  <text x="36" y="201" fill="#00D2FF" font-size="10.2" font-weight="600" class="txt">$ ./verify_stack --rag=fts5-faiss --cv=dual-branch --api=nestjs</text>
+  <text x="36" y="218" fill="#CBD5E1" font-size="10.2" class="txt"><tspan fill="#00F59B" font-weight="700">[OK]</tspan> 6 FLAGSHIP CLUSTERS ACTIVE // ZERO HALLUCINATION GUARD</text>
+  <text x="36" y="235" fill="#FFE600" font-size="10.2" font-weight="600" class="txt">$ status --target=@codebypython --mode=rgb-hud</text>
+
+  <!-- Right Pixel-Art Workstation Viewport -->
+  <g shape-rendering="crispEdges">
+    <rect x="554" y="20" width="308" height="228" fill="#06080F" stroke="#26304D" stroke-width="2"/>
+    <rect x="556" y="22" width="304" height="224" fill="#080B13"/>
+    <rect x="560" y="26" width="296" height="160" fill="#0D1322"/>
+    <rect x="560" y="186" width="296" height="56" fill="#151C2E"/>
+    <rect x="560" y="186" width="296" height="4" fill="#263354"/>
+    <rect x="560" y="230" width="296" height="12" fill="#0E1320"/>
+    <rect x="568" y="30" width="40" height="4" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="616" y="30" width="40" height="4" fill="#FF8A00" class="rgb-c1"/>
+    <rect x="664" y="30" width="40" height="4" fill="#FFE600" class="rgb-c2"/>
+    <rect x="712" y="30" width="40" height="4" fill="#00F59B" class="rgb-c3"/>
+    <rect x="760" y="30" width="40" height="4" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="808" y="30" width="40" height="4" fill="#8B5CF6" class="rgb-c5"/>
+    <rect x="568" y="42" width="88" height="52" fill="#1E293B"/>
+    <rect x="572" y="46" width="80" height="44" fill="#091122"/>
+    <rect x="632" y="50" width="12" height="12" fill="#FFE600"/>
+    <rect x="636" y="50" width="8" height="8" fill="#091122"/>
+    <rect x="580" y="54" width="4" height="4" fill="#F8FAFC" class="star-a"/>
+    <rect x="600" y="50" width="4" height="4" fill="#00D2FF" class="star-b"/>
+    <rect x="616" y="58" width="4" height="4" fill="#FF2A85" class="star-a"/>
+    <rect x="588" y="66" width="4" height="4" fill="#00F59B" class="star-b"/>
+    <rect x="572" y="78" width="16" height="12" fill="#162038"/>
+    <rect x="588" y="70" width="20" height="20" fill="#1B2845"/>
+    <rect x="608" y="82" width="24" height="8" fill="#162038"/>
+    <rect x="632" y="74" width="20" height="16" fill="#1B2845"/>
+    <rect x="592" y="74" width="4" height="4" fill="#FFE600"/>
+    <rect x="600" y="78" width="4" height="4" fill="#00D2FF"/>
+    <rect x="612" y="82" width="16" height="4" fill="#FF8A00" class="rgb-c1"/>
+    <rect x="640" y="78" width="4" height="4" fill="#FF2A85"/>
+    <rect x="608" y="42" width="4" height="52" fill="#1E293B"/>
+    <rect x="624" y="166" width="12" height="20" fill="#28344E"/>
+    <rect x="612" y="182" width="36" height="4" fill="#364669"/>
+    <rect x="592" y="102" width="80" height="64" fill="#2A3652"/>
+    <rect x="596" y="106" width="72" height="56" fill="#071324"/>
+    <rect x="592" y="162" width="80" height="4" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="600" y="110" width="28" height="4" fill="#00D2FF"/>
+    <rect x="600" y="118" width="32" height="36" fill="#0D253F"/>
+    <rect x="608" y="122" width="16" height="28" fill="#00A8E8"/>
+    <rect x="612" y="126" width="8" height="20" fill="#00F59B"/>
+    <rect x="612" y="134" width="8" height="8" fill="#FFE600"/>
+    <rect x="616" y="134" width="4" height="4" fill="#FF2A85"/>
+    <rect x="636" y="114" width="24" height="4" fill="#8B5CF6"/>
+    <rect x="636" y="122" width="28" height="8" fill="#132D46"/>
+    <rect x="636" y="122" width="20" height="8" fill="#00F59B"/>
+    <rect x="636" y="134" width="28" height="8" fill="#132D46"/>
+    <rect x="636" y="134" width="24" height="8" fill="#00D2FF"/>
+    <rect x="636" y="146" width="16" height="4" fill="#FFE600"/>
+    <rect x="656" y="146" width="8" height="4" fill="#FF2A85"/>
+    <rect x="600" y="118" width="28" height="4" fill="#00F59B" class="scan-beam"/>
+    <rect x="712" y="166" width="12" height="20" fill="#28344E"/>
+    <rect x="700" y="182" width="36" height="4" fill="#364669"/>
+    <rect x="676" y="98" width="84" height="68" fill="#2A3652"/>
+    <rect x="680" y="102" width="76" height="60" fill="#090D1A"/>
+    <rect x="676" y="162" width="84" height="4" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="680" y="102" width="76" height="8" fill="#151D33"/>
+    <rect x="684" y="102" width="16" height="4" fill="#00F59B"/>
+    <rect x="704" y="102" width="16" height="4" fill="#8B5CF6"/>
+    <rect x="680" y="110" width="12" height="52" fill="#101629"/>
+    <rect x="696" y="114" width="20" height="4" fill="#FF2A85"/>
+    <rect x="720" y="114" width="24" height="4" fill="#00D2FF"/>
+    <rect x="700" y="122" width="32" height="4" fill="#00F59B"/>
+    <rect x="736" y="122" width="12" height="4" fill="#FFE600"/>
+    <rect x="700" y="130" width="16" height="4" fill="#8B5CF6"/>
+    <rect x="720" y="130" width="28" height="4" fill="#CBD5E1"/>
+    <rect x="696" y="138" width="36" height="4" fill="#FF8A00"/>
+    <rect x="700" y="146" width="24" height="4" fill="#00D2FF"/>
+    <rect x="728" y="146" width="20" height="4" fill="#00F59B"/>
+    <rect x="696" y="154" width="16" height="4" fill="#FFE600"/>
+    <rect x="716" y="154" width="8" height="4" fill="#00F59B" class="cursor-blink"/>
+    <rect x="572" y="150" width="4" height="8" fill="#CBD5E1" class="steam-1"/>
+    <rect x="580" y="146" width="4" height="8" fill="#94A3B8" class="steam-2"/>
+    <rect x="576" y="154" width="4" height="8" fill="#E2E8F0" class="steam-3"/>
+    <rect x="568" y="166" width="20" height="24" fill="#334155"/>
+    <rect x="572" y="166" width="12" height="4" fill="#78350F"/>
+    <rect x="568" y="174" width="20" height="8" fill="#FF8A00"/>
+    <rect x="588" y="170" width="4" height="12" fill="#475569"/>
+    <rect x="564" y="190" width="28" height="4" fill="#1E293B"/>
+    <rect x="772" y="142" width="4" height="8" fill="#64748B"/>
+    <rect x="772" y="138" width="4" height="4" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="760" y="150" width="28" height="24" fill="#3B4B6B"/>
+    <rect x="764" y="154" width="20" height="16" fill="#090E1A"/>
+    <rect x="768" y="158" width="4" height="8" fill="#00F59B" class="bot-eye"/>
+    <rect x="776" y="158" width="4" height="8" fill="#00F59B" class="bot-eye"/>
+    <rect x="764" y="174" width="20" height="12" fill="#2A3652"/>
+    <rect x="768" y="178" width="12" height="4" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="764" y="186" width="8" height="4" fill="#1E293B"/>
+    <rect x="776" y="186" width="8" height="4" fill="#1E293B"/>
+    <rect x="792" y="78" width="56" height="108" fill="#24304B"/>
+    <rect x="796" y="82" width="32" height="100" fill="#080C16"/>
+    <rect x="832" y="82" width="12" height="100" fill="#131A2B"/>
+    <rect x="796" y="186" width="12" height="4" fill="#334155"/>
+    <rect x="832" y="186" width="12" height="4" fill="#334155"/>
+    <rect x="804" y="98" width="12" height="12" fill="#1E293B"/>
+    <rect x="808" y="102" width="4" height="4" fill="#00F59B" class="rgb-c3"/>
+    <rect x="820" y="94" width="4" height="20" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="824" y="94" width="4" height="20" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="796" y="130" width="32" height="8" fill="#1E293B"/>
+    <rect x="800" y="130" width="24" height="4" fill="#8B5CF6" class="rgb-c5"/>
+    <rect x="796" y="162" width="32" height="20" fill="#111827"/>
+    <rect x="800" y="170" width="20" height="4" fill="#00F59B" class="rgb-c2"/>
+    <rect x="832" y="86" width="4" height="8" fill="#FF2A85" class="fan-p0"/>
+    <rect x="836" y="86" width="8" height="4" fill="#00F59B" class="fan-p1"/>
+    <rect x="840" y="90" width="4" height="8" fill="#00D2FF" class="fan-p2"/>
+    <rect x="832" y="94" width="8" height="4" fill="#FFE600" class="fan-p3"/>
+    <rect x="836" y="90" width="4" height="4" fill="#F8FAFC"/>
+    <rect x="832" y="102" width="12" height="4" fill="#1E293B"/>
+    <rect x="832" y="118" width="4" height="8" fill="#FF2A85" class="fan-p0"/>
+    <rect x="836" y="118" width="8" height="4" fill="#00F59B" class="fan-p1"/>
+    <rect x="840" y="122" width="4" height="8" fill="#00D2FF" class="fan-p2"/>
+    <rect x="832" y="126" width="8" height="4" fill="#FFE600" class="fan-p3"/>
+    <rect x="836" y="122" width="4" height="4" fill="#F8FAFC"/>
+    <rect x="832" y="134" width="12" height="4" fill="#1E293B"/>
+    <rect x="832" y="150" width="4" height="8" fill="#FF2A85" class="fan-p0"/>
+    <rect x="836" y="150" width="8" height="4" fill="#00F59B" class="fan-p1"/>
+    <rect x="840" y="154" width="4" height="8" fill="#00D2FF" class="fan-p2"/>
+    <rect x="832" y="158" width="8" height="4" fill="#FFE600" class="fan-p3"/>
+    <rect x="836" y="154" width="4" height="4" fill="#F8FAFC"/>
+    <rect x="832" y="166" width="12" height="4" fill="#1E293B"/>
+    <rect x="604" y="194" width="180" height="32" fill="#0B0F1C"/>
+    <rect x="604" y="194" width="180" height="4" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="604" y="222" width="180" height="4" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="624" y="198" width="100" height="20" fill="#1E293B"/>
+    <rect x="628" y="202" width="92" height="12" fill="#090D16"/>
+    <rect x="628" y="202" width="4" height="4" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="632" y="206" width="4" height="4" fill="#FFE600" class="rgb-c2"/>
+    <rect x="636" y="202" width="4" height="4" fill="#FF8A00" class="rgb-c1"/>
+    <rect x="640" y="206" width="4" height="4" fill="#00F59B" class="rgb-c3"/>
+    <rect x="644" y="202" width="4" height="4" fill="#FFE600" class="rgb-c2"/>
+    <rect x="648" y="206" width="4" height="4" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="652" y="202" width="4" height="4" fill="#00F59B" class="rgb-c3"/>
+    <rect x="656" y="206" width="4" height="4" fill="#8B5CF6" class="rgb-c5"/>
+    <rect x="660" y="202" width="4" height="4" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="664" y="206" width="4" height="4" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="668" y="202" width="4" height="4" fill="#8B5CF6" class="rgb-c5"/>
+    <rect x="672" y="206" width="4" height="4" fill="#FF8A00" class="rgb-c1"/>
+    <rect x="676" y="202" width="4" height="4" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="680" y="206" width="4" height="4" fill="#FFE600" class="rgb-c2"/>
+    <rect x="684" y="202" width="4" height="4" fill="#FF8A00" class="rgb-c1"/>
+    <rect x="688" y="206" width="4" height="4" fill="#00F59B" class="rgb-c3"/>
+    <rect x="692" y="202" width="4" height="4" fill="#FFE600" class="rgb-c2"/>
+    <rect x="696" y="206" width="4" height="4" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="700" y="202" width="4" height="4" fill="#00F59B" class="rgb-c3"/>
+    <rect x="704" y="206" width="4" height="4" fill="#8B5CF6" class="rgb-c5"/>
+    <rect x="708" y="202" width="4" height="4" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="712" y="206" width="4" height="4" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="632" y="210" width="12" height="4" fill="#8B5CF6" class="rgb-c5"/>
+    <rect x="648" y="210" width="44" height="4" fill="#00F59B" class="rgb-c3"/>
+    <rect x="696" y="210" width="16" height="4" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="744" y="202" width="16" height="16" fill="#26334D"/>
+    <rect x="748" y="202" width="8" height="4" fill="#00D2FF" class="rgb-c4"/>
+    <rect x="744" y="214" width="16" height="4" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="556" y="22" width="304" height="224" fill="url(#scan-hero)"/>
+  </g>
+</svg>
