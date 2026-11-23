@@ -1,0 +1,58 @@
+name: Refresh Pixel RGB Profile Overview
+
+on:
+  schedule:
+    - cron: "17 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-pixel-overview
+  cancel-in-progress: true
+
+jobs:
+  refresh-hud:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live GitHub telemetry into metrics.json
+        env:
+          GH_METRICS_TOKEN: ${{ secrets.GH_METRICS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/fetch_github_metrics.py \
+            --username "${{ github.repository_owner }}" \
+            --output metrics.json
+
+      - name: Regenerate deterministic Pixel RGB SVG panels
+        run: |
+          python scripts/generate_pixel_rgb.py \
+            --metrics metrics.json \
+            --out-dir assets
+
+      - name: Validate XML integrity, zero-emoji policy, and unit tests
+        run: |
+          python scripts/validate_pixel_overview.py
+          python -m unittest discover -s tests -v
+
+      - name: Commit updated telemetry and SVG panels
+        run: |
+          if [ -n "$(git status --porcelain -- metrics.json assets/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add metrics.json assets/*.svg
+            git commit -m "chore(telemetry): refresh live GitHub metrics and Pixel RGB HUD"
+            git push origin HEAD:main
+          else
+            echo "[OK] No telemetry changes detected."
+          fi
