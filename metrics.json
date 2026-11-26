@@ -5,14 +5,14 @@
   "updated_at": "2026-11-28",
   "source": "github_graphql_viewer",
   "repositories": {
-    "public": 42,
+    "public": 43,
     "private": 22,
-    "total": 64
+    "total": 65
   },
   "commits": {
     "year_2025": 341,
-    "year_2026": 1003,
-    "total_2025_2026": 1344
+    "year_2026": 1017,
+    "total_2025_2026": 1358
   },
   "activity": {
     "active_days": 352,
@@ -24,17 +24,17 @@
   "languages": [
     {
       "name": "Python",
-      "percent": 45.3,
+      "percent": 45.5,
       "color": "#00D2FF"
     },
     {
       "name": "TypeScript",
-      "percent": 16.1,
+      "percent": 16.0,
       "color": "#8B5CF6"
     },
     {
       "name": "JavaScript",
-      "percent": 27.2,
+      "percent": 27.1,
       "color": "#FFE600"
     },
     {
@@ -51,7 +51,7 @@
   "contributions": {
     "range_start": "2025-11-23",
     "range_end": "2026-11-28",
-    "total_last_53_weeks": 1135,
+    "total_last_53_weeks": 1149,
     "calendar": [
       {
         "date": "2025-11-23",
@@ -1825,17 +1825,17 @@
       },
       {
         "date": "2026-11-12",
-        "count": 4,
+        "count": 5,
         "future": false
       },
       {
         "date": "2026-11-13",
-        "count": 3,
+        "count": 5,
         "future": false
       },
       {
         "date": "2026-11-14",
-        "count": 4,
+        "count": 5,
         "future": false
       },
       {
@@ -1870,17 +1870,17 @@
       },
       {
         "date": "2026-11-21",
-        "count": 2,
+        "count": 5,
         "future": false
       },
       {
         "date": "2026-11-22",
-        "count": 2,
+        "count": 5,
         "future": false
       },
       {
         "date": "2026-11-23",
-        "count": 7,
+        "count": 8,
         "future": false
       },
       {
@@ -1895,7 +1895,7 @@
       },
       {
         "date": "2026-11-26",
-        "count": 1,
+        "count": 3,
         "future": false
       },
       {
@@ -1905,7 +1905,7 @@
       },
       {
         "date": "2026-11-28",
-        "count": 35,
+        "count": 36,
         "future": false
       }
     ]

@@ -620,7 +620,7 @@ def generate_hero_svg(metrics: Dict[str, Any]) -> str:
 
   <!-- Crisp Typography Layer -->
   <text x="46" y="34" fill="#00F59B" font-size="10.5" font-weight="700" letter-spacing="0.6" class="txt">[ONLINE :: {location}]</text>
-  <text x="364" y="34" fill="{TEXT_MUTED}" font-size="10" font-weight="700" class="txt">SYS.HUD // REV.2026</text>
+  <text x="448" y="34" fill="{TEXT_MUTED}" font-size="9.5" font-weight="700" text-anchor="end" class="txt">SYS.HUD // REV.2026</text>
 
   <!-- Hero Title with Pixel Shadow -->
   <text x="28" y="73" fill="#05070C" font-size="20.5" font-weight="800" letter-spacing="0.5" class="txt">NGUYEN TRUNG KIEN // @CODEBYPYTHON</text>
@@ -1374,11 +1374,13 @@ def generate_rgb_divider_svg() -> str:
     <rect x="0" y="0" width="{width}" height="{height}" fill="{OBSIDIAN_VOID}"/>
     <rect x="0" y="7" width="{width}" height="2" fill="#182036"/>
     {"".join(segments)}
-    <!-- Center Arcade Diamond Node -->
-    <rect x="434" y="3" width="12" height="10" fill="#0B0D14" stroke="#F8FAFC" stroke-width="2"/>
+    <!-- Center Arcade RGB Node (Obsidian + Cyan/Magenta, zero stark white outline) -->
+    <rect x="430" y="6" width="4" height="4" fill="#FF2A85" class="rgb-c0"/>
+    <rect x="435" y="4" width="10" height="8" fill="#0E1322" stroke="#00D2FF" stroke-width="1"/>
     <rect x="438" y="6" width="4" height="4" fill="#00F59B" class="rgb-c3"/>
+    <rect x="446" y="6" width="4" height="4" fill="#8B5CF6" class="rgb-c5"/>
     <!-- Sweeping Scanline Highlight -->
-    <rect x="-120" y="5" width="120" height="6" fill="#FFFFFF" fill-opacity="0.32">
+    <rect x="-120" y="6" width="120" height="4" fill="#00D2FF" fill-opacity="0.24">
       <animate attributeName="x" from="-120" to="880" dur="3.2s" repeatCount="indefinite"/>
     </rect>
   </g>
