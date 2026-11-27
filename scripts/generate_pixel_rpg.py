@@ -89,8 +89,8 @@ def shared_rpg_css() -> str:
       50%      { opacity: 0.48; }
     }
     @keyframes lampGlow {
-      0%, 100% { opacity: 0.22; }
-      50%      { opacity: 0.34; }
+      0%, 100% { opacity: 0.75; }
+      50%      { opacity: 1.0; }
     }
     @keyframes cursorBlink {
       0%, 49%  { opacity: 1; }
@@ -539,28 +539,31 @@ def _render_sanctum_diorama(x0: int, y0: int) -> str:
         ]
     )
 
-    # 5. Right Desk: Antique Brass Architect's Banker Lamp + Open Chronicle Tome (gx=55..72, gy=24..51)
+    # 5. Right Desk: Classic Emerald & Antique Brass Banker's Lamp + Open Chronicle Tome
     parts.extend(
         [
-            # Soft warm golden light cone cast by the brass shade
-            p_rect(55, 29, 14, 8, BRASS_GOLD, "lamp-aura"),
-            p_rect(54, 37, 16, 6, BRASS_GOLD, "lamp-aura"),
-            # Lamp base & brass stem
-            p_rect(63, 40, 6, 2, "#3B281D"),
-            p_rect(64, 39, 4, 1, BRASS_DEEP),
-            p_rect(65, 27, 2, 12, BRASS_DEEP),
-            p_rect(61, 26, 6, 1, BRASS_GOLD),
-            # Stepped Antique Brass Banker's Shade
-            p_rect(57, 25, 10, 1, BRASS_BRIGHT),
-            p_rect(56, 26, 12, 2, BRASS_GOLD),
-            p_rect(56, 28, 12, 1, BRASS_DEEP),
-            p_rect(58, 28, 8, 1, "#FFF3C4"),     # Warm filament glow under shade
+            # Delicate tapered warm light cone beneath shade (subtle low opacity)
+            p_rect(58, 30, 8, 3, BRASS_BRIGHT, "lamp-aura", opacity=0.14),
+            p_rect(57, 33, 10, 4, BRASS_GOLD, "lamp-aura", opacity=0.11),
+            p_rect(56, 37, 12, 5, BRASS_GOLD, "lamp-aura", opacity=0.08),
+            # Stepped Walnut & Antique Brass Lamp Base (gx=63..70, gy=40..42)
+            p_rect(63, 41, 7, 1, BRASS_DEEP),
+            p_rect(64, 40, 5, 1, BRASS_GOLD),
+            # Slender Curved Antique Brass Neck (right-side swan neck: gx=68, gy=27..40)
+            p_rect(68, 28, 1, 12, BRASS_GOLD),
+            p_rect(64, 26, 5, 1, BRASS_GOLD),
+            p_rect(67, 27, 2, 1, BRASS_DEEP),
+            # Iconic Emerald-Glass & Brass-Trimmed Banker's Shade (gx=57..66, gy=26..29)
+            p_rect(58, 26, 7, 1, SAGE_EMERALD),
+            p_rect(57, 27, 9, 2, "#28614E"),
+            p_rect(57, 29, 9, 1, BRASS_GOLD),     # Brass bottom rim of shade
+            p_rect(59, 30, 5, 1, "#FFF3C4"),      # Warm bulb filament peek
             # Open Leather-Bound Engineering Chronicle / Codex on Desk (gx=55..70, gy=44..50)
-            p_rect(55, 44, 15, 7, "#3B2419"),    # Leather book cover
-            p_rect(56, 45, 6, 5, "#DFD3BC"),     # Left parchment page
-            p_rect(63, 45, 6, 5, "#D5C7AD"),     # Right parchment page
-            p_rect(62, 45, 1, 6, "#8C3B2B"),     # Crimson/brass ribbon bookmark
-            p_rect(57, 46, 4, 1, "#5C4E3C"),     # Ink lines on parchment
+            p_rect(55, 44, 15, 7, "#3B2419"),     # Leather book cover
+            p_rect(56, 45, 6, 5, "#DFD3BC"),      # Left parchment page
+            p_rect(63, 45, 6, 5, "#D5C7AD"),      # Right parchment page
+            p_rect(62, 45, 1, 6, "#8C3B2B"),      # Ribbon bookmark
+            p_rect(57, 46, 4, 1, "#5C4E3C"),      # Ink lines on parchment
             p_rect(57, 48, 4, 1, "#5C4E3C"),
             p_rect(64, 46, 4, 1, "#5C4E3C"),
             p_rect(64, 48, 3, 1, BRASS_DEEP),
@@ -816,7 +819,7 @@ def generate_telemetry_svg(metrics: Dict[str, Any]) -> str:
         for s_i in range(12):
             s_fill = lcolor if s_i < lit_count else "#1D2738"
             leds.append(
-                f'<rect x="{732 + s_i * 7}" y="{ry - 7}" width="5" height="8" fill="{s_fill}"/>'
+                f'<rect x="{740 + s_i * 6}" y="{ry - 7}" width="4" height="8" fill="{s_fill}"/>'
             )
         lang_rows_svg.append(
             f'<text x="638" y="{ry}" fill="{TEXT_SECONDARY}" font-size="9.5" font-weight="700" class="txt">{lname}</text>'
