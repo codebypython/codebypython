@@ -11,8 +11,8 @@
   },
   "commits": {
     "year_2025": 341,
-    "year_2026": 1017,
-    "total_2025_2026": 1358
+    "year_2026": 1019,
+    "total_2025_2026": 1360
   },
   "activity": {
     "active_days": 352,
@@ -24,34 +24,34 @@
   "languages": [
     {
       "name": "Python",
-      "percent": 45.5,
-      "color": "#00D2FF"
+      "percent": 44.9,
+      "color": "#4FA3D1"
     },
     {
       "name": "TypeScript",
-      "percent": 16.0,
-      "color": "#8B5CF6"
+      "percent": 15.7,
+      "color": "#D4A853"
     },
     {
       "name": "JavaScript",
-      "percent": 27.1,
-      "color": "#FFE600"
+      "percent": 27.7,
+      "color": "#3E9B74"
     },
     {
       "name": "C# / PowerShell",
-      "percent": 11.3,
-      "color": "#00F59B"
+      "percent": 11.6,
+      "color": "#94A3B8"
     },
     {
       "name": "MATLAB",
       "percent": 0.1,
-      "color": "#FF2A85"
+      "color": "#B87D56"
     }
   ],
   "contributions": {
     "range_start": "2025-11-23",
     "range_end": "2026-11-28",
-    "total_last_53_weeks": 1149,
+    "total_last_53_weeks": 1151,
     "calendar": [
       {
         "date": "2025-11-23",
@@ -1900,7 +1900,7 @@
       },
       {
         "date": "2026-11-27",
-        "count": 14,
+        "count": 16,
         "future": false
       },
       {

@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="EXP Telemetry - Live Engineering Metrics">
+  <title>EXP TELEMETRY // ENGINEERING METRICS</title>
+  <style>
+    .txt { font-family: 'JetBrains Mono','Cascadia Mono','Fira Code','Consolas','Courier New',monospace; }
+    @keyframes calmPulse {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.48; }
+    }
+    @keyframes lampGlow {
+      0%, 100% { opacity: 0.22; }
+      50%      { opacity: 0.34; }
+    }
+    @keyframes cursorBlink {
+      0%, 49%  { opacity: 1; }
+      50%, 100%{ opacity: 0; }
+    }
+    @keyframes steamRise {
+      0%   { transform: translateY(0px); opacity: 0.72; }
+      50%  { transform: translateY(-4px); opacity: 0.38; }
+      100% { transform: translateY(-8px); opacity: 0.04; }
+    }
+    @keyframes scanSweep {
+      0%   { transform: translateY(0px); opacity: 0.38; }
+      50%  { transform: translateY(36px); opacity: 0.16; }
+      100% { transform: translateY(0px); opacity: 0.38; }
+    }
+    .beacon-pulse { animation: calmPulse 3.2s ease-in-out infinite; }
+    .lamp-aura { animation: lampGlow 4.4s ease-in-out infinite; }
+    .star-a { animation: calmPulse 4.2s ease-in-out infinite; }
+    .star-b { animation: calmPulse 3.5s ease-in-out infinite; animation-delay: -1.6s; }
+    .cursor-blink { animation: cursorBlink 1.1s steps(2, end) infinite; }
+    .steam-1 { animation: steamRise 3.0s ease-in-out infinite; }
+    .steam-2 { animation: steamRise 3.0s ease-in-out infinite; animation-delay: -1.0s; }
+    .steam-3 { animation: steamRise 3.0s ease-in-out infinite; animation-delay: -2.0s; }
+    .scan-beam { animation: scanSweep 4.8s ease-in-out infinite; }
+  </style>
+  <defs>
+    <pattern id="pgrid-telemetry" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="1" height="1" fill="#2A394F" fill-opacity="0.28"/>
+    </pattern>
+    <pattern id="scan-telemetry" width="8" height="4" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="8" height="2" fill="#080B10" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="880" height="210" fill="#0B0F15"/>
+  <rect x="3" y="3" width="874" height="204" fill="#111722" stroke="#263346" stroke-width="2"/>
+  <rect x="6" y="6" width="868" height="198" fill="url(#pgrid-telemetry)" stroke="#1E293A" stroke-width="1"/>
+  <g shape-rendering="crispEdges">
+    <!-- Top-Left Brass Filigree -->
+    <rect x="3" y="3" width="18" height="2" fill="#D4A853"/>
+    <rect x="3" y="3" width="2" height="18" fill="#D4A853"/>
+    <rect x="5" y="5" width="4" height="4" fill="#8C6A2B"/>
+    <rect x="6" y="6" width="2" height="2" fill="#E5C175"/>
+    <!-- Top-Right Brass Filigree -->
+    <rect x="859" y="3" width="18" height="2" fill="#D4A853"/>
+    <rect x="875" y="3" width="2" height="18" fill="#D4A853"/>
+    <rect x="871" y="5" width="4" height="4" fill="#8C6A2B"/>
+    <rect x="872" y="6" width="2" height="2" fill="#E5C175"/>
+    <!-- Bottom-Left Brass Filigree -->
+    <rect x="3" y="205" width="18" height="2" fill="#D4A853"/>
+    <rect x="3" y="189" width="2" height="18" fill="#D4A853"/>
+    <rect x="5" y="201" width="4" height="4" fill="#8C6A2B"/>
+    <rect x="6" y="202" width="2" height="2" fill="#E5C175"/>
+    <!-- Bottom-Right Brass Filigree -->
+    <rect x="859" y="205" width="18" height="2" fill="#D4A853"/>
+    <rect x="875" y="189" width="2" height="18" fill="#D4A853"/>
+    <rect x="871" y="201" width="4" height="4" fill="#8C6A2B"/>
+    <rect x="872" y="202" width="2" height="2" fill="#E5C175"/>
+    <!-- Center Top & Bottom Brass Rivets -->
+    <rect x="432" y="3" width="16" height="2" fill="#8C6A2B"/>
+    <rect x="438" y="3" width="4" height="2" fill="#E5C175"/>
+    <rect x="432" y="205" width="16" height="2" fill="#8C6A2B"/>
+    <rect x="438" y="205" width="4" height="2" fill="#E5C175"/>
+  </g>
+
+  <!-- Dual-Label Top Header Strip -->
+  <g shape-rendering="crispEdges">
+    <rect x="16" y="14" width="848" height="24" fill="#0D131C" stroke="#263346" stroke-width="1"/>
+    <rect x="24" y="22" width="8" height="8" fill="#D4A853"/>
+    <rect x="36" y="24" width="4" height="4" fill="#4FA3D1"/>
+  </g>
+  <text x="48" y="30" fill="#D4A853" font-size="11.2" font-weight="800" letter-spacing="0.5" class="txt">EXP TELEMETRY <tspan fill="#8696AD">//</tspan> <tspan fill="#F1F5F9">ENGINEERING METRICS</tspan></text>
+  <text x="852" y="30" fill="#8696AD" font-size="9.8" font-weight="700" text-anchor="end" class="txt">[VERIFIED SYNC :: 2026-11-28]</text>
+
+  <!-- Panel 1: Repositories -->
+  <g shape-rendering="crispEdges">
+    <rect x="16" y="46" width="196" height="148" fill="#161E2C" stroke="#263346" stroke-width="1"/>
+    <rect x="16" y="46" width="196" height="3" fill="#4FA3D1"/>
+    <rect x="16" y="46" width="6" height="2" fill="#D4A853"/><rect x="16" y="46" width="2" height="6" fill="#D4A853"/><rect x="206" y="46" width="6" height="2" fill="#D4A853"/><rect x="210" y="46" width="2" height="6" fill="#D4A853"/><rect x="16" y="192" width="6" height="2" fill="#8C6A2B"/><rect x="206" y="192" width="6" height="2" fill="#8C6A2B"/>
+    <rect x="32" y="56" width="8" height="2" fill="#D4A853"/>
+<rect x="30" y="58" width="12" height="2" fill="#D4A853"/>
+<rect x="28" y="60" width="4" height="2" fill="#D4A853"/>
+<rect x="36" y="60" width="8" height="2" fill="#D4A853"/>
+<rect x="28" y="62" width="16" height="2" fill="#D4A853"/>
+<rect x="28" y="64" width="4" height="2" fill="#D4A853"/>
+<rect x="34" y="64" width="4" height="2" fill="#4FA3D1"/>
+<rect x="40" y="64" width="4" height="2" fill="#D4A853"/>
+<rect x="28" y="66" width="4" height="2" fill="#D4A853"/>
+<rect x="34" y="66" width="4" height="2" fill="#4FA3D1"/>
+<rect x="40" y="66" width="4" height="2" fill="#D4A853"/>
+<rect x="30" y="68" width="12" height="2" fill="#D4A853"/>
+<rect x="32" y="70" width="8" height="2" fill="#D4A853"/>
+    <rect x="28" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="38" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="48" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="58" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="68" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="78" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="88" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="98" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="108" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="118" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="128" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="138" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="148" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="158" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="168" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="178" y="134" width="8" height="10" fill="#8C6A2B"/>
+  </g>
+  <text x="50" y="68" fill="#4FA3D1" font-size="10.2" font-weight="800" class="txt">REPOSITORY INDEX</text>
+  <text x="28" y="108" fill="#F1F5F9" font-size="28" font-weight="800" class="txt">65</text>
+  <text x="28" y="124" fill="#8696AD" font-size="9.4" font-weight="700" class="txt">OWNED REPOSITORIES</text>
+  <text x="28" y="164" fill="#4FA3D1" font-size="10" font-weight="700" class="txt">PUBLIC: 43</text>
+  <text x="28" y="180" fill="#D4A853" font-size="10" font-weight="700" class="txt">PRIVATE: 22</text>
+
+  <!-- Panel 2: 2025-2026 Commits -->
+  <g shape-rendering="crispEdges">
+    <rect x="220" y="46" width="196" height="148" fill="#161E2C" stroke="#263346" stroke-width="1"/>
+    <rect x="220" y="46" width="196" height="3" fill="#3E9B74"/>
+    <rect x="220" y="46" width="6" height="2" fill="#D4A853"/><rect x="220" y="46" width="2" height="6" fill="#D4A853"/><rect x="410" y="46" width="6" height="2" fill="#D4A853"/><rect x="414" y="46" width="2" height="6" fill="#D4A853"/><rect x="220" y="192" width="6" height="2" fill="#8C6A2B"/><rect x="410" y="192" width="6" height="2" fill="#8C6A2B"/>
+    <rect x="238" y="56" width="4" height="2" fill="#3E9B74"/>
+<rect x="236" y="58" width="8" height="2" fill="#3E9B74"/>
+<rect x="236" y="60" width="2" height="2" fill="#3E9B74"/>
+<rect x="242" y="60" width="2" height="2" fill="#3E9B74"/>
+<rect x="232" y="62" width="16" height="2" fill="#3E9B74"/>
+<rect x="236" y="64" width="2" height="2" fill="#3E9B74"/>
+<rect x="242" y="64" width="2" height="2" fill="#3E9B74"/>
+<rect x="236" y="66" width="8" height="2" fill="#3E9B74"/>
+<rect x="238" y="68" width="4" height="2" fill="#D4A853"/>
+<rect x="238" y="70" width="4" height="2" fill="#D4A853"/>
+    <rect x="232" y="134" width="8" height="10" fill="#3E9B74"/><rect x="242" y="134" width="8" height="10" fill="#3E9B74"/><rect x="252" y="134" width="8" height="10" fill="#3E9B74"/><rect x="262" y="134" width="8" height="10" fill="#3E9B74"/><rect x="272" y="134" width="8" height="10" fill="#3E9B74"/><rect x="282" y="134" width="8" height="10" fill="#3E9B74"/><rect x="292" y="134" width="8" height="10" fill="#3E9B74"/><rect x="302" y="134" width="8" height="10" fill="#3E9B74"/><rect x="312" y="134" width="8" height="10" fill="#3E9B74"/><rect x="322" y="134" width="8" height="10" fill="#3E9B74"/><rect x="332" y="134" width="8" height="10" fill="#3E9B74"/><rect x="342" y="134" width="8" height="10" fill="#3E9B74"/><rect x="352" y="134" width="8" height="10" fill="#D4A853"/><rect x="362" y="134" width="8" height="10" fill="#D4A853"/><rect x="372" y="134" width="8" height="10" fill="#D4A853"/><rect x="382" y="134" width="8" height="10" fill="#D4A853"/>
+  </g>
+  <text x="254" y="68" fill="#3E9B74" font-size="10.2" font-weight="800" class="txt">2025-2026 COMMITS</text>
+  <text x="232" y="108" fill="#F1F5F9" font-size="28" font-weight="800" class="txt">1,360</text>
+  <text x="232" y="124" fill="#8696AD" font-size="9.4" font-weight="700" class="txt">VERIFIED CONTRIBUTIONS</text>
+  <text x="232" y="164" fill="#3E9B74" font-size="10" font-weight="700" class="txt">2026 TOTAL: 1,019</text>
+  <text x="232" y="180" fill="#D4A853" font-size="10" font-weight="700" class="txt">2025 TOTAL: 341</text>
+
+  <!-- Panel 3: Active Days & Streak -->
+  <g shape-rendering="crispEdges">
+    <rect x="424" y="46" width="196" height="148" fill="#161E2C" stroke="#263346" stroke-width="1"/>
+    <rect x="424" y="46" width="196" height="3" fill="#D4A853"/>
+    <rect x="424" y="46" width="6" height="2" fill="#D4A853"/><rect x="424" y="46" width="2" height="6" fill="#D4A853"/><rect x="614" y="46" width="6" height="2" fill="#D4A853"/><rect x="618" y="46" width="2" height="6" fill="#D4A853"/><rect x="424" y="192" width="6" height="2" fill="#8C6A2B"/><rect x="614" y="192" width="6" height="2" fill="#8C6A2B"/>
+    <rect x="440" y="56" width="8" height="2" fill="#D4A853"/>
+<rect x="438" y="58" width="2" height="2" fill="#D4A853"/>
+<rect x="440" y="58" width="8" height="2" fill="#F1F5F9"/>
+<rect x="448" y="58" width="2" height="2" fill="#D4A853"/>
+<rect x="436" y="60" width="2" height="2" fill="#D4A853"/>
+<rect x="438" y="60" width="2" height="2" fill="#F1F5F9"/>
+<rect x="440" y="60" width="8" height="2" fill="#D4A853"/>
+<rect x="448" y="60" width="2" height="2" fill="#F1F5F9"/>
+<rect x="450" y="60" width="2" height="2" fill="#D4A853"/>
+<rect x="438" y="62" width="12" height="2" fill="#D4A853"/>
+<rect x="440" y="64" width="8" height="2" fill="#D4A853"/>
+<rect x="442" y="66" width="4" height="2" fill="#D4A853"/>
+<rect x="440" y="68" width="8" height="2" fill="#4FA3D1"/>
+<rect x="438" y="70" width="12" height="2" fill="#4FA3D1"/>
+    <rect x="436" y="134" width="8" height="10" fill="#D4A853"/><rect x="446" y="134" width="8" height="10" fill="#D4A853"/><rect x="456" y="134" width="8" height="10" fill="#D4A853"/><rect x="466" y="134" width="8" height="10" fill="#D4A853"/><rect x="476" y="134" width="8" height="10" fill="#D4A853"/><rect x="486" y="134" width="8" height="10" fill="#D4A853"/><rect x="496" y="134" width="8" height="10" fill="#D4A853"/><rect x="506" y="134" width="8" height="10" fill="#D4A853"/><rect x="516" y="134" width="8" height="10" fill="#D4A853"/><rect x="526" y="134" width="8" height="10" fill="#D4A853"/><rect x="536" y="134" width="8" height="10" fill="#D4A853"/><rect x="546" y="134" width="8" height="10" fill="#D4A853"/><rect x="556" y="134" width="8" height="10" fill="#D4A853"/><rect x="566" y="134" width="8" height="10" fill="#1D2738"/><rect x="576" y="134" width="8" height="10" fill="#1D2738"/><rect x="586" y="134" width="8" height="10" fill="#1D2738"/>
+  </g>
+  <text x="458" y="68" fill="#D4A853" font-size="10.2" font-weight="800" class="txt">CADENCE &amp; STREAK</text>
+  <text x="436" y="108" fill="#F1F5F9" font-size="28" font-weight="800" class="txt">352D</text>
+  <text x="436" y="124" fill="#8696AD" font-size="9.4" font-weight="700" class="txt">CONSISTENCY :: 83.0%</text>
+  <text x="436" y="164" fill="#E5C175" font-size="10" font-weight="700" class="txt">CURRENT STREAK: 28D</text>
+  <text x="436" y="180" fill="#4FA3D1" font-size="10" font-weight="700" class="txt">LONGEST STREAK: 28D</text>
+
+  <!-- Panel 4: Language Distribution -->
+  <g shape-rendering="crispEdges">
+    <rect x="628" y="46" width="236" height="148" fill="#161E2C" stroke="#263346" stroke-width="1"/>
+    <rect x="628" y="46" width="236" height="3" fill="#94A3B8"/>
+    <rect x="628" y="46" width="6" height="2" fill="#D4A853"/><rect x="628" y="46" width="2" height="6" fill="#D4A853"/><rect x="858" y="46" width="6" height="2" fill="#D4A853"/><rect x="862" y="46" width="2" height="6" fill="#D4A853"/><rect x="628" y="192" width="6" height="2" fill="#8C6A2B"/><rect x="858" y="192" width="6" height="2" fill="#8C6A2B"/>
+    <rect x="644" y="54" width="4" height="2" fill="#4FA3D1"/>
+<rect x="650" y="54" width="4" height="2" fill="#D4A853"/>
+<rect x="656" y="54" width="4" height="2" fill="#3E9B74"/>
+<rect x="644" y="56" width="4" height="2" fill="#4FA3D1"/>
+<rect x="650" y="56" width="4" height="2" fill="#D4A853"/>
+<rect x="656" y="56" width="4" height="2" fill="#3E9B74"/>
+<rect x="644" y="60" width="4" height="2" fill="#94A3B8"/>
+<rect x="650" y="60" width="4" height="2" fill="#B87D56"/>
+<rect x="656" y="60" width="4" height="2" fill="#4FA3D1"/>
+<rect x="644" y="62" width="4" height="2" fill="#94A3B8"/>
+<rect x="650" y="62" width="4" height="2" fill="#B87D56"/>
+<rect x="656" y="62" width="4" height="2" fill="#4FA3D1"/>
+<rect x="644" y="66" width="16" height="2" fill="#D4A853"/>
+<rect x="644" y="68" width="16" height="2" fill="#4FA3D1"/>
+  </g>
+  <text x="666" y="64" fill="#F1F5F9" font-size="10.2" font-weight="800" class="txt">LANGUAGE DISTRIBUTION</text>
+  <text x="638" y="76" fill="#CBD5E1" font-size="9.5" font-weight="700" class="txt">Python</text><g shape-rendering="crispEdges"><rect x="732" y="69" width="5" height="8" fill="#4FA3D1"/><rect x="739" y="69" width="5" height="8" fill="#4FA3D1"/><rect x="746" y="69" width="5" height="8" fill="#4FA3D1"/><rect x="753" y="69" width="5" height="8" fill="#4FA3D1"/><rect x="760" y="69" width="5" height="8" fill="#4FA3D1"/><rect x="767" y="69" width="5" height="8" fill="#1D2738"/><rect x="774" y="69" width="5" height="8" fill="#1D2738"/><rect x="781" y="69" width="5" height="8" fill="#1D2738"/><rect x="788" y="69" width="5" height="8" fill="#1D2738"/><rect x="795" y="69" width="5" height="8" fill="#1D2738"/><rect x="802" y="69" width="5" height="8" fill="#1D2738"/><rect x="809" y="69" width="5" height="8" fill="#1D2738"/></g><text x="856" y="76" fill="#4FA3D1" font-size="9.5" font-weight="700" text-anchor="end" class="txt">44.9%</text><text x="638" y="99" fill="#CBD5E1" font-size="9.5" font-weight="700" class="txt">TypeScript</text><g shape-rendering="crispEdges"><rect x="732" y="92" width="5" height="8" fill="#D4A853"/><rect x="739" y="92" width="5" height="8" fill="#D4A853"/><rect x="746" y="92" width="5" height="8" fill="#1D2738"/><rect x="753" y="92" width="5" height="8" fill="#1D2738"/><rect x="760" y="92" width="5" height="8" fill="#1D2738"/><rect x="767" y="92" width="5" height="8" fill="#1D2738"/><rect x="774" y="92" width="5" height="8" fill="#1D2738"/><rect x="781" y="92" width="5" height="8" fill="#1D2738"/><rect x="788" y="92" width="5" height="8" fill="#1D2738"/><rect x="795" y="92" width="5" height="8" fill="#1D2738"/><rect x="802" y="92" width="5" height="8" fill="#1D2738"/><rect x="809" y="92" width="5" height="8" fill="#1D2738"/></g><text x="856" y="99" fill="#D4A853" font-size="9.5" font-weight="700" text-anchor="end" class="txt">15.7%</text><text x="638" y="122" fill="#CBD5E1" font-size="9.5" font-weight="700" class="txt">JavaScript</text><g shape-rendering="crispEdges"><rect x="732" y="115" width="5" height="8" fill="#3E9B74"/><rect x="739" y="115" width="5" height="8" fill="#3E9B74"/><rect x="746" y="115" width="5" height="8" fill="#3E9B74"/><rect x="753" y="115" width="5" height="8" fill="#1D2738"/><rect x="760" y="115" width="5" height="8" fill="#1D2738"/><rect x="767" y="115" width="5" height="8" fill="#1D2738"/><rect x="774" y="115" width="5" height="8" fill="#1D2738"/><rect x="781" y="115" width="5" height="8" fill="#1D2738"/><rect x="788" y="115" width="5" height="8" fill="#1D2738"/><rect x="795" y="115" width="5" height="8" fill="#1D2738"/><rect x="802" y="115" width="5" height="8" fill="#1D2738"/><rect x="809" y="115" width="5" height="8" fill="#1D2738"/></g><text x="856" y="122" fill="#3E9B74" font-size="9.5" font-weight="700" text-anchor="end" class="txt">27.7%</text><text x="638" y="145" fill="#CBD5E1" font-size="9.5" font-weight="700" class="txt">C# / PowerShell</text><g shape-rendering="crispEdges"><rect x="732" y="138" width="5" height="8" fill="#94A3B8"/><rect x="739" y="138" width="5" height="8" fill="#1D2738"/><rect x="746" y="138" width="5" height="8" fill="#1D2738"/><rect x="753" y="138" width="5" height="8" fill="#1D2738"/><rect x="760" y="138" width="5" height="8" fill="#1D2738"/><rect x="767" y="138" width="5" height="8" fill="#1D2738"/><rect x="774" y="138" width="5" height="8" fill="#1D2738"/><rect x="781" y="138" width="5" height="8" fill="#1D2738"/><rect x="788" y="138" width="5" height="8" fill="#1D2738"/><rect x="795" y="138" width="5" height="8" fill="#1D2738"/><rect x="802" y="138" width="5" height="8" fill="#1D2738"/><rect x="809" y="138" width="5" height="8" fill="#1D2738"/></g><text x="856" y="145" fill="#94A3B8" font-size="9.5" font-weight="700" text-anchor="end" class="txt">11.6%</text><text x="638" y="168" fill="#CBD5E1" font-size="9.5" font-weight="700" class="txt">MATLAB</text><g shape-rendering="crispEdges"><rect x="732" y="161" width="5" height="8" fill="#B87D56"/><rect x="739" y="161" width="5" height="8" fill="#1D2738"/><rect x="746" y="161" width="5" height="8" fill="#1D2738"/><rect x="753" y="161" width="5" height="8" fill="#1D2738"/><rect x="760" y="161" width="5" height="8" fill="#1D2738"/><rect x="767" y="161" width="5" height="8" fill="#1D2738"/><rect x="774" y="161" width="5" height="8" fill="#1D2738"/><rect x="781" y="161" width="5" height="8" fill="#1D2738"/><rect x="788" y="161" width="5" height="8" fill="#1D2738"/><rect x="795" y="161" width="5" height="8" fill="#1D2738"/><rect x="802" y="161" width="5" height="8" fill="#1D2738"/><rect x="809" y="161" width="5" height="8" fill="#1D2738"/></g><text x="856" y="168" fill="#B87D56" font-size="9.5" font-weight="700" text-anchor="end" class="txt">0.1%</text>
+</svg>
