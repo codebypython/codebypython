@@ -1,4 +1,4 @@
-"""Unit tests for the @codebypython Pixel RGB Overview generator & metrics tools."""
+"""Unit tests for the @codebypython Mature Pixel RPG Overview generator & metrics tools."""
 
 from __future__ import annotations
 
@@ -15,11 +15,11 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 import fetch_github_metrics as fetcher  # noqa: E402
-import generate_pixel_rgb as generator  # noqa: E402
+import generate_pixel_rpg as generator  # noqa: E402
 import validate_pixel_overview as validator  # noqa: E402
 
 
-class TestPixelRgbOverview(unittest.TestCase):
+class TestPixelRpgOverview(unittest.TestCase):
     def test_streak_and_calendar_math(self) -> None:
         as_of = dt.date(2026, 11, 28)
         window_start = dt.date(2026, 11, 20)
@@ -44,7 +44,7 @@ class TestPixelRgbOverview(unittest.TestCase):
         self.assertEqual(len(cal["calendar"]), 53 * 7)
         self.assertEqual(cal["total_last_53_weeks"], 21)
 
-    def test_deterministic_svg_generation_and_xml_validity(self) -> None:
+    def test_deterministic_svg_generation_palette_and_xml_validity(self) -> None:
         with tempfile.TemporaryDirectory() as tmp_dir:
             tmp_path = pathlib.Path(tmp_dir)
             metrics_path = tmp_path / "metrics.json"
@@ -70,6 +70,8 @@ class TestPixelRgbOverview(unittest.TestCase):
                 text_b = p_b.read_text(encoding="utf-8")
                 self.assertEqual(text_a, text_b)
                 self.assertEqual(validator.find_emojis_in_text(text_a), [])
+                for neon_hex in validator.PROHIBITED_NEON_HEXES:
+                    self.assertNotIn(neon_hex, text_a.upper())
                 tree = ET.parse(p_a)
                 self.assertTrue(tree.getroot().tag.endswith("svg"))
 

@@ -29,11 +29,11 @@ GITHUB_GRAPHQL_URL = "https://api.github.com/graphql"
 GITHUB_API_BASE = "https://api.github.com"
 
 HUD_LANGUAGE_SPECS: List[Tuple[str, str, Tuple[str, ...]]] = [
-    ("Python", "#00D2FF", ("Python",)),
-    ("TypeScript", "#8B5CF6", ("TypeScript",)),
-    ("JavaScript", "#FFE600", ("JavaScript", "HTML", "CSS")),
-    ("C# / PowerShell", "#00F59B", ("C#", "PowerShell", "Batchfile", "Shell")),
-    ("MATLAB", "#FF2A85", ("MATLAB", "M", "Octave")),
+    ("Python", "#4FA3D1", ("Python",)),
+    ("TypeScript", "#D4A853", ("TypeScript",)),
+    ("JavaScript", "#3E9B74", ("JavaScript", "HTML", "CSS")),
+    ("C# / PowerShell", "#94A3B8", ("C#", "PowerShell", "Batchfile", "Shell")),
+    ("MATLAB", "#B87D56", ("MATLAB", "M", "Octave")),
 ]
 
 VIEWER_LOGIN_QUERY = "query { viewer { login } }"
@@ -489,11 +489,11 @@ def build_demo_preview_metrics(username: str, as_of: dt.date) -> Dict[str, Any]:
         },
         "activity": activity,
         "languages": [
-            {"name": "Python", "percent": 44.5, "color": "#00D2FF"},
-            {"name": "TypeScript", "percent": 27.0, "color": "#8B5CF6"},
-            {"name": "JavaScript", "percent": 14.5, "color": "#FFE600"},
-            {"name": "C# / PowerShell", "percent": 9.0, "color": "#00F59B"},
-            {"name": "MATLAB", "percent": 5.0, "color": "#FF2A85"},
+            {"name": "Python", "percent": 44.5, "color": "#4FA3D1"},
+            {"name": "TypeScript", "percent": 27.0, "color": "#D4A853"},
+            {"name": "JavaScript", "percent": 14.5, "color": "#3E9B74"},
+            {"name": "C# / PowerShell", "percent": 9.0, "color": "#94A3B8"},
+            {"name": "MATLAB", "percent": 5.0, "color": "#B87D56"},
         ],
         "contributions": contributions,
     }

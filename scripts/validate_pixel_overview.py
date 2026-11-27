@@ -1,12 +1,11 @@
-"""Strict XML, Dimensions, External-URL, and Zero-Emoji Validator for @codebypython.
+"""Strict XML, Dimensions, Palette, External-URL, and Zero-Emoji Validator for @codebypython.
 
 Verifies:
-1. All 6 required SVG panels exist, parse cleanly via `xml.etree.ElementTree.parse()`,
-   match exact target `width`, `height`, and `viewBox`, contain `shape-rendering="crispEdges"`,
-   and contain zero external image/stat/font URLs.
-2. Zero Unicode decorative emojis exist anywhere across `README.md`, `PROGRESS.md`,
-   `metrics.json`, `.gitignore`, `.github/workflows/*.yml`, `scripts/*.py`, `tests/*.py`,
-   and `assets/*.svg`.
+1. All 6 required Mature Pixel RPG SVG panels exist, parse cleanly via
+   `xml.etree.ElementTree.parse()`, match exact target `width`, `height`, and `viewBox`,
+   contain `shape-rendering="crispEdges"`, contain zero external URLs, and contain
+   zero prohibited neon rainbow hex codes (`#FF2A85`, `#FFE600`, `#00F59B`, `#00D2FF`, `#FF8A00`).
+2. Zero Unicode decorative emojis exist anywhere across repository text/code/SVG files.
 3. Every relative `./assets/*.svg` reference in `README.md` resolves to an existing file.
 """
 
@@ -21,22 +20,29 @@ from typing import Dict, List, Tuple
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 EXPECTED_SVGS: Dict[str, Tuple[int, int]] = {
-    "hero-pixel-rgb.svg": (880, 270),
-    "telemetry-rgb.svg": (880, 210),
-    "featured-quests-rgb.svg": (880, 360),
-    "tech-arsenal-rgb.svg": (880, 210),
-    "contrib-arcade-rgb.svg": (880, 200),
-    "rgb-divider.svg": (880, 16),
+    "hero-pixel-rpg.svg": (880, 284),
+    "telemetry-pixel-rpg.svg": (880, 210),
+    "featured-quests-pixel-rpg.svg": (880, 368),
+    "tech-arsenal-pixel-rpg.svg": (880, 210),
+    "contrib-chronicle-pixel-rpg.svg": (880, 200),
+    "rpg-divider.svg": (880, 18),
 }
 
-# Strict Unicode emoji codepoint ranges (excludes standard ASCII & punctuation bullet U+2022)
+PROHIBITED_NEON_HEXES: Tuple[str, ...] = (
+    "#FF2A85",
+    "#FFE600",
+    "#00F59B",
+    "#00D2FF",
+    "#FF8A00",
+)
+
 EMOJI_RANGES: Tuple[Tuple[int, int], ...] = (
-    (0x1F000, 0x1FAFF),  # Mahjong, Enclosed, Misc Pictographs, Emoticons, Transport, Supplemental
-    (0x2600, 0x27BF),    # Misc Symbols & Dingbats
-    (0x2300, 0x23FF),    # Misc Technical Pictographs (watches, hourglasses, keyboards)
-    (0x2B50, 0x2B55),    # Stars / circles used as decorative emoji
-    (0xFE0E, 0xFE0F),    # Variation selectors
-    (0x1F1E6, 0x1F1FF),  # Regional indicator flags
+    (0x1F000, 0x1FAFF),
+    (0x2600, 0x27BF),
+    (0x2300, 0x23FF),
+    (0x2B50, 0x2B55),
+    (0xFE0E, 0xFE0F),
+    (0x1F1E6, 0x1F1FF),
 )
 
 
@@ -85,13 +91,15 @@ def validate_svgs(assets_dir: pathlib.Path) -> List[str]:
 
         raw_text = svg_path.read_text(encoding="utf-8")
         if 'shape-rendering="crispEdges"' not in raw_text:
-            errors.append(f"{filename}: missing shape-rendering=\"crispEdges\" pixel layer")
+            errors.append(f'{filename}: missing shape-rendering="crispEdges" pixel layer')
 
-        # Ensure zero external HTTP URLs other than standard W3C XML/SVG namespaces
+        upper_text = raw_text.upper()
+        for neon_hex in PROHIBITED_NEON_HEXES:
+            if neon_hex in upper_text:
+                errors.append(f"{filename}: contains prohibited neon RGB color {neon_hex}")
+
         urls = re.findall(r"https?://[^\s\"'<>)]+", raw_text)
-        disallowed_urls = [
-            u for u in urls if not u.startswith("http://www.w3.org/")
-        ]
+        disallowed_urls = [u for u in urls if not u.startswith("http://www.w3.org/")]
         if disallowed_urls:
             errors.append(f"{filename}: disallowed external URL(s): {disallowed_urls}")
 
@@ -131,7 +139,11 @@ def validate_zero_emojis_and_links(repo_root: pathlib.Path) -> List[str]:
         errors.append("Missing README.md at repository root")
     else:
         readme_text = readme_path.read_text(encoding="utf-8")
-        if "github-readme-stats" in readme_text or "herokuapp.com" in readme_text or "capsule-render" in readme_text:
+        if (
+            "github-readme-stats" in readme_text
+            or "herokuapp.com" in readme_text
+            or "capsule-render" in readme_text
+        ):
             errors.append("README.md still references prohibited external third-party stat servers")
         asset_refs = re.findall(r"\./assets/[A-Za-z0-9_.-]+\.svg", readme_text)
         for ref in set(asset_refs):
@@ -151,14 +163,17 @@ def main() -> int:
     errors = validate_svgs(REPO_ROOT / "assets")
     errors.extend(validate_zero_emojis_and_links(REPO_ROOT))
     if errors:
-        print(f"[FAIL] Pixel RGB Overview validation failed with {len(errors)} error(s):", file=sys.stderr)
+        print(
+            f"[FAIL] Pixel RPG Overview validation failed with {len(errors)} error(s):",
+            file=sys.stderr,
+        )
         for err in errors:
             print(f"  - {err}", file=sys.stderr)
         return 1
 
     print(
-        f"[OK] Validation PASSED: {len(EXPECTED_SVGS)}/6 SVGs parsed cleanly via ElementTree, "
-        "exact dimensions verified, 0 external stat URLs, 0 Unicode emojis across all files."
+        f"[OK] Validation PASSED: {len(EXPECTED_SVGS)}/6 Mature Pixel RPG SVGs parsed cleanly via ElementTree, "
+        "exact dimensions & Obsidian-Brass palette verified, 0 external stat URLs, 0 Unicode emojis."
     )
     return 0
 

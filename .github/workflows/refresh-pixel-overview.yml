@@ -1,4 +1,4 @@
-name: Refresh Pixel RGB Profile Overview
+name: Refresh Pixel RPG Profile Overview
 
 on:
   schedule:
@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  refresh-hud:
+  refresh-dossier:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -34,13 +34,13 @@ jobs:
             --username "${{ github.repository_owner }}" \
             --output metrics.json
 
-      - name: Regenerate deterministic Pixel RGB SVG panels
+      - name: Regenerate deterministic Mature Pixel RPG SVG panels
         run: |
-          python scripts/generate_pixel_rgb.py \
+          python scripts/generate_pixel_rpg.py \
             --metrics metrics.json \
             --out-dir assets
 
-      - name: Validate XML integrity, zero-emoji policy, and unit tests
+      - name: Validate XML integrity, palette guardrails, zero-emoji policy, and unit tests
         run: |
           python scripts/validate_pixel_overview.py
           python -m unittest discover -s tests -v
@@ -51,7 +51,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add metrics.json assets/*.svg
-            git commit -m "chore(telemetry): refresh live GitHub metrics and Pixel RGB HUD"
+            git commit -m "chore(telemetry): refresh live GitHub metrics and Pixel RPG dossier"
             git push origin HEAD:main
           else
             echo "[OK] No telemetry changes detected."
