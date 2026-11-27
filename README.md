@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/codebypython">
-    <img src="./assets/hero-pixel-rpg.svg" width="880" alt="Nguyen Trung Kien (@codebypython) - Tactical Pixel RPG Engineer Dossier" />
+    <img src="./assets/hero-pixel-rpg.svg" width="880" alt="Nguyen Trung Kien (@codebypython) - IT Undergraduate (DUT) Software Engineering Overview" />
   </a>
 </div>
 
@@ -19,28 +19,34 @@
 </div>
 
 <div align="center">
-  <img src="./assets/featured-quests-pixel-rpg.svg" width="880" alt="Quest Log - Flagship Production Systems" />
+  <img src="./assets/featured-quests-pixel-rpg.svg" width="880" alt="Project Log - Public Repositories" />
 </div>
 
-### `[QUEST LOG] // FLAGSHIP PRODUCTION SYSTEMS`
+### `[PROJECT LOG] // PUBLIC REPOSITORIES`
 
-| TIER | SYSTEM / REPOSITORY | DOMAIN & ARCHITECTURE | SOURCE |
+| CATEGORY | REPOSITORY | STACK & SCOPE | SOURCE |
 | :--- | :--- | :--- | :---: |
-| **`[LEGENDARY // FLAGSHIP]`** | **[`VietLawAssist`](https://github.com/codebypython/VietLawAssist)** | Hybrid 4-stage Legal RAG (`SQLite FTS5 BM25` + `PhoBERT FAISS` + `RRF`), QLoRA 4-bit Vietnamese legal model, FastAPI streaming backend | [`[OPEN_REPO]`](https://github.com/codebypython/VietLawAssist) |
-| **`[LEGENDARY // FLAGSHIP]`** | **[`pediatric-bone-age-ai`](https://github.com/codebypython/pediatric-bone-age-ai)** | Dual-Branch Medical Computer Vision (`ResNet` / `EfficientNet` / `ConvNeXt`), Bio-Clinical conditioning, Grad-CAM XAI quantitative pipeline | [`[OPEN_REPO]`](https://github.com/codebypython/pediatric-bone-age-ai) |
-| **`[LEGENDARY // FLAGSHIP]`** | **[`agent-platform`](https://github.com/codebypython/agent-platform)** | Multi-Flow Project, Learning & SOP Autonomous Agent Orchestrator with deterministic checkpointing and pre-execution verification gates | [`[OPEN_REPO]`](https://github.com/codebypython/agent-platform) |
-| **`[EPIC // ENTERPRISE]`** | **[`vietlaw-edtech-enterprise`](https://github.com/codebypython/vietlaw-edtech-enterprise)** | Full-Stack Enterprise Legal EdTech (`NestJS` + `React`), WCAG 2.1 AA accessible interface, OWASP security hardening, automated CI/CD & load tests | [`[OPEN_REPO]`](https://github.com/codebypython/vietlaw-edtech-enterprise) |
-| **`[EPIC // ENTERPRISE]`** | **[`NestJS-tutorial-clone-medium`](https://github.com/codebypython/NestJS-tutorial-clone-medium)** | Modular Stateless JWT & TypeORM Backend engineered with strict subsystem boundaries, constant-time auth verification, and scoped E2E suites | [`[OPEN_REPO]`](https://github.com/codebypython/NestJS-tutorial-clone-medium) |
-| **`[EPIC // ENTERPRISE]`** | **[`pldc-tool`](https://github.com/codebypython/pldc-tool)** &#8226; **[`sungrid`](https://github.com/codebypython/sungrid)** | Symbolic Vietnamese Civil Code inheritance engine (`AST Sandbox` + `SQLite WAL FTS5`) & token-driven modern TypeScript / Vite / Tailwind web apps | [`[PLDC_TOOL]`](https://github.com/codebypython/pldc-tool) &#8226; [`[SUNGRID]`](https://github.com/codebypython/sungrid) |
+| **`[FULL-STACK PROJECT]`** | **[`vietlaw-edtech-enterprise`](https://github.com/codebypython/vietlaw-edtech-enterprise)** | Legal EdTech web platform (`NestJS` + `React`), accessible WCAG 2.1 AA interface, authentication & CI checks | [`[OPEN_REPO]`](https://github.com/codebypython/vietlaw-edtech-enterprise) |
+| **`[FULL-STACK PROJECT]`** | **[`public-infra-system-danang`](https://github.com/codebypython/public-infra-system-danang)** | Da Nang public infrastructure management application with Python AI service integration & Docker setup | [`[OPEN_REPO]`](https://github.com/codebypython/public-infra-system-danang) |
+| **`[BACKEND LAB]`** | **[`NestJS-tutorial-clone-medium`](https://github.com/codebypython/NestJS-tutorial-clone-medium)** | Modular stateless JWT & TypeORM REST backend practicing clean subsystem boundaries and scoped E2E testing | [`[OPEN_REPO]`](https://github.com/codebypython/NestJS-tutorial-clone-medium) |
+| **`[FULL-STACK PROJECT]`** | **[`secondhand-marketplace`](https://github.com/codebypython/secondhand-marketplace)** | TypeScript secondhand e-commerce web application covering item listings, search, and buyer/seller flows | [`[OPEN_REPO]`](https://github.com/codebypython/secondhand-marketplace) |
+| **`[COURSE PBL]`** | **[`PBL_LeafMed`](https://github.com/codebypython/PBL_LeafMed)** | University Project-Based Learning web application for plant leaf disease recognition and lookup | [`[OPEN_REPO]`](https://github.com/codebypython/PBL_LeafMed) |
+| **`[WEB & STUDY APPS]`** | **[`sungrid`](https://github.com/codebypython/sungrid)** &#8226; **[`Nihongo-renshuu`](https://github.com/codebypython/Nihongo-renshuu)** | Interactive `TypeScript` / `Vite` / `Tailwind` grid app & `Python` JLPT N3 spaced-repetition study tool | [`[SUNGRID]`](https://github.com/codebypython/sungrid) &#8226; [`[NIHONGO]`](https://github.com/codebypython/Nihongo-renshuu) |
 
-**`[EXTENDED PUBLIC MODULES]`** :: [`pediatric-bone-age-modular`](https://github.com/codebypython/pediatric-bone-age-modular) &#8226; [`vision-attention-ml`](https://github.com/codebypython/vision-attention-ml) &#8226; [`vietlaw-frontend-lab`](https://github.com/codebypython/vietlaw-frontend-lab) &#8226; [`modern-control-electro-hydraulic`](https://github.com/codebypython/modern-control-electro-hydraulic) &#8226; [`antigravity-ui-pptx-skills`](https://github.com/codebypython/antigravity-ui-pptx-skills) &#8226; [`warroom-mvp`](https://github.com/codebypython/warroom-mvp) &#8226; [`danang-job-radar`](https://github.com/codebypython/danang-job-radar) &#8226; [`Nihongo-renshuu`](https://github.com/codebypython/Nihongo-renshuu)
+**`[ADDITIONAL COURSE & WEB REPOS]`** :: [`FBM_project`](https://github.com/codebypython/FBM_project) (`Django` Football Pitch Booking App) &#8226; [`PBL5`](https://github.com/codebypython/PBL5) (`Python` Course PBL5) &#8226; [`K23_PBL2`](https://github.com/codebypython/K23_PBL2) (`C++` Foundational Course PBL2)
+
+### `[SKILL LEVEL FORMULA] // LIFELONG LEARNING CURVE`
+
+- **Why levels sit around `LV.12 - LV.20 / 100`:** Instead of arbitrary self-rated `90%+` bars, each `LV` on the overview card is computed deterministically from real study duration (`years_studied` since starting each stack at university) and hands-on GitHub activity (`commits + active_days` weighted by language share in `metrics.json`):
+  `LV = round(6.5 * ln(1 + years_studied) + 2.8 * ln(1 + domain_usage / 30))` (capped on a `1..100` scale).
+- **Lifelong Mastery:** Under this logarithmic curve, a 3rd-4th year undergraduate naturally sits in the `LV.12 - LV.20` apprentice range, a 40-year veteran reaches roughly `LV.45`, and hitting `LV.100` would take `~10,000` years of continuous practice — a lighthearted reminder that software engineering is a vast ocean and learning never ends.
 
 <div align="center">
   <img src="./assets/rpg-divider.svg" width="880" alt="" />
 </div>
 
 <div align="center">
-  <img src="./assets/tech-arsenal-pixel-rpg.svg" width="880" alt="Equipped Arsenal - Core Tech Stack" />
+  <img src="./assets/tech-arsenal-pixel-rpg.svg" width="880" alt="Tech Stack - Tools in Practice" />
 </div>
 
 <div align="center">
@@ -51,9 +57,9 @@
   <img src="./assets/contrib-chronicle-pixel-rpg.svg" width="880" alt="Campaign Chronicle - 53-Week Contribution Activity" />
 </div>
 
-### `[COMM LINK] // ENGINEER CONTACT`
+### `[COMM LINK] // CONTACT`
 
-- **`[IDENTITY]`** :: **Nguyen Trung Kien (`@codebypython`)** — Faculty of Information Technology, Da Nang University of Science and Technology ([`DUT`](https://dut.udn.vn))
+- **`[IDENTITY]`** :: **Nguyen Trung Kien (`@codebypython`)** — IT Undergraduate (Year 3-4 // Software Engineering Track), Da Nang University of Science and Technology ([`DUT`](https://dut.udn.vn))
 - **`[DIRECT_MAIL]`** :: [`kien1152005@gmail.com`](mailto:kien1152005@gmail.com)
 - **`[LINKEDIN]`** :: [`linkedin.com/in/ntk1152005`](https://www.linkedin.com/in/ntk1152005/)
 - **`[CV_RESUME]`** :: <!-- Paste CV URL here, e.g.: [Download CV](https://...) -->

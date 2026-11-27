@@ -78,6 +78,47 @@ class TestPixelRpgOverview(unittest.TestCase):
             svg_errors = validator.validate_svgs(assets_a)
             self.assertEqual(svg_errors, [])
 
+    def test_lifelong_skill_levels_are_realistic_and_monotonic(self) -> None:
+        undergrad_metrics = generator.normalize_metrics(
+            {
+                "updated_at": "2026-11-28",
+                "commits": {"year_2025": 341, "year_2026": 1020, "total_2025_2026": 1361},
+                "activity": {"active_days": 352},
+                "languages": [
+                    {"name": "Python", "percent": 45.0},
+                    {"name": "JavaScript", "percent": 28.0},
+                    {"name": "TypeScript", "percent": 16.0},
+                    {"name": "C# / PowerShell", "percent": 11.0},
+                ],
+            }
+        )
+        undergrad_skills = generator.compute_lifelong_skills(undergrad_metrics)
+        self.assertEqual(len(undergrad_skills), 4)
+        for _, lit_pips, lv, _, _, _ in undergrad_skills:
+            # Year 3-4 student should sit realistically in LV.10..LV.25/100, never inflated 90+
+            self.assertGreaterEqual(lv, 8)
+            self.assertLessEqual(lv, 28)
+            self.assertGreaterEqual(lit_pips, 1)
+            self.assertLessEqual(lit_pips, 4)
+
+        veteran_metrics = generator.normalize_metrics(
+            {
+                "updated_at": "2063-11-28",
+                "commits": {"year_2025": 5000, "year_2026": 45000, "total_2025_2026": 50000},
+                "activity": {"active_days": 10000},
+                "languages": [
+                    {"name": "Python", "percent": 50.0},
+                    {"name": "JavaScript", "percent": 20.0},
+                    {"name": "TypeScript", "percent": 20.0},
+                    {"name": "C# / PowerShell", "percent": 10.0},
+                ],
+            }
+        )
+        veteran_skills = generator.compute_lifelong_skills(veteran_metrics)
+        for u_item, v_item in zip(undergrad_skills, veteran_skills):
+            self.assertGreater(v_item[2], u_item[2])
+            self.assertLess(v_item[2], 99)
+
 
 if __name__ == "__main__":
     unittest.main()

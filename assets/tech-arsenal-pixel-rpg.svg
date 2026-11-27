@@ -7,8 +7,8 @@
       50%      { opacity: 0.48; }
     }
     @keyframes lampGlow {
-      0%, 100% { opacity: 0.22; }
-      50%      { opacity: 0.34; }
+      0%, 100% { opacity: 0.75; }
+      50%      { opacity: 1.0; }
     }
     @keyframes cursorBlink {
       0%, 49%  { opacity: 1; }
@@ -78,8 +78,8 @@
     <rect x="16" y="14" width="848" height="22" fill="#0D131C" stroke="#263346" stroke-width="1"/>
     <rect x="24" y="21" width="8" height="8" fill="#D4A853"/>
   </g>
-  <text x="40" y="29" fill="#D4A853" font-size="11.2" font-weight="800" letter-spacing="0.5" class="txt">EQUIPPED ARSENAL <tspan fill="#8696AD">//</tspan> <tspan fill="#F1F5F9">CORE TECH STACK</tspan></text>
-  <text x="852" y="29" fill="#3E9B74" font-size="9.6" font-weight="700" text-anchor="end" class="txt">[8 PRODUCTION MODULES VERIFIED]</text>
+  <text x="40" y="29" fill="#D4A853" font-size="11.2" font-weight="800" letter-spacing="0.5" class="txt">TECH STACK <tspan fill="#8696AD">//</tspan> <tspan fill="#F1F5F9">TOOLS IN PRACTICE</tspan></text>
+  <text x="852" y="29" fill="#3E9B74" font-size="9.6" font-weight="700" text-anchor="end" class="txt">[COURSEWORK &amp; LAB STACK]</text>
 
   <!-- Calm Brass & Steel Architecture Bus Conduit -->
   <g shape-rendering="crispEdges">

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="368" viewBox="0 0 880 368" role="img" aria-label="Quest Log - Flagship Production Systems">
-  <title>QUEST LOG // FLAGSHIP SYSTEMS</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="368" viewBox="0 0 880 368" role="img" aria-label="Project Log - Public Repositories">
+  <title>PROJECT LOG // PUBLIC REPOSITORIES</title>
   <style>
     .txt { font-family: 'JetBrains Mono','Cascadia Mono','Fira Code','Consolas','Courier New',monospace; }
     @keyframes calmPulse {
@@ -7,8 +7,8 @@
       50%      { opacity: 0.48; }
     }
     @keyframes lampGlow {
-      0%, 100% { opacity: 0.22; }
-      50%      { opacity: 0.34; }
+      0%, 100% { opacity: 0.75; }
+      50%      { opacity: 1.0; }
     }
     @keyframes cursorBlink {
       0%, 49%  { opacity: 1; }
@@ -79,15 +79,15 @@
     <rect x="24" y="22" width="8" height="8" fill="#D4A853"/>
     <rect x="36" y="24" width="4" height="4" fill="#3E9B74"/>
   </g>
-  <text x="48" y="30" fill="#D4A853" font-size="11.2" font-weight="800" letter-spacing="0.5" class="txt">QUEST LOG <tspan fill="#8696AD">//</tspan> <tspan fill="#F1F5F9">FLAGSHIP SYSTEMS</tspan></text>
-  <text x="852" y="30" fill="#D4A853" font-size="9.8" font-weight="700" text-anchor="end" class="txt">[3 LEGENDARY // 3 EPIC]</text>
+  <text x="48" y="30" fill="#D4A853" font-size="11.2" font-weight="800" letter-spacing="0.5" class="txt">PROJECT LOG <tspan fill="#8696AD">//</tspan> <tspan fill="#F1F5F9">PUBLIC REPOSITORIES</tspan></text>
+  <text x="852" y="30" fill="#D4A853" font-size="9.8" font-weight="700" text-anchor="end" class="txt">[FULL-STACK // BACKEND LAB // PBL]</text>
   
   <g>
     <g shape-rendering="crispEdges">
       <rect x="16" y="48" width="274" height="148" fill="#161E2C" stroke="#263346" stroke-width="1"/>
       <rect x="16" y="48" width="274" height="3" fill="#D4A853"/>
       <rect x="16" y="48" width="6" height="2" fill="#D4A853"/><rect x="16" y="48" width="2" height="6" fill="#D4A853"/><rect x="284" y="48" width="6" height="2" fill="#D4A853"/><rect x="288" y="48" width="2" height="6" fill="#D4A853"/><rect x="16" y="194" width="6" height="2" fill="#8C6A2B"/><rect x="284" y="194" width="6" height="2" fill="#8C6A2B"/>
-      <rect x="144" y="59" width="136" height="17" fill="#0C1119" stroke="#D4A853" stroke-width="1"/>
+      <rect x="160" y="59" width="120" height="17" fill="#0C1119" stroke="#D4A853" stroke-width="1"/>
       <rect x="36" y="59" width="4" height="2" fill="#D4A853"/>
 <rect x="30" y="61" width="16" height="2" fill="#D4A853"/>
 <rect x="32" y="63" width="2" height="2" fill="#D4A853"/>
@@ -107,85 +107,82 @@
 <rect x="32" y="75" width="12" height="2" fill="#D4A853"/>
 <rect x="30" y="77" width="16" height="2" fill="#8C6A2B"/>
     </g>
-    <text x="212" y="71" fill="#D4A853" font-size="8.4" font-weight="800" text-anchor="middle" class="txt">[LEGENDARY // FLAGSHIP]</text>
-    <text x="28" y="98" fill="#F1F5F9" font-size="12.4" font-weight="800" class="txt">VietLawAssist</text>
-    <text x="28" y="122" fill="#CBD5E1" font-size="9.9" font-weight="600" class="txt">Hybrid BM25 + Dense Vector Legal RAG</text>
-    <text x="28" y="141" fill="#8696AD" font-size="9.5" class="txt">SQLite FTS5, PhoBERT FAISS &amp; Local LLM</text>
-    <rect x="28" y="166" width="54" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="34" y="178" fill="#E5C175" font-size="8.6" font-weight="700" class="txt">FASTAPI</text><rect x="88" y="166" width="72" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="94" y="178" fill="#E5C175" font-size="8.6" font-weight="700" class="txt">FTS5+FAISS</text><rect x="166" y="166" width="42" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="172" y="178" fill="#E5C175" font-size="8.6" font-weight="700" class="txt">QLORA</text>
+    <text x="220" y="71" fill="#D4A853" font-size="8.4" font-weight="800" text-anchor="middle" class="txt">[FULL-STACK PROJECT]</text>
+    <text x="28" y="98" fill="#F1F5F9" font-size="11.0" font-weight="800" class="txt">vietlaw-edtech-enterprise</text>
+    <text x="28" y="122" fill="#CBD5E1" font-size="9.9" font-weight="600" class="txt">Legal EdTech Web App (NestJS + React)</text>
+    <text x="28" y="141" fill="#8696AD" font-size="9.5" class="txt">Accessible WCAG 2.1 AA UI &amp; CI Checks</text>
+    <rect x="28" y="166" width="48" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="34" y="178" fill="#E5C175" font-size="8.6" font-weight="700" class="txt">NESTJS</text><rect x="82" y="166" width="42" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="88" y="178" fill="#E5C175" font-size="8.6" font-weight="700" class="txt">REACT</text><rect x="130" y="166" width="72" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="136" y="178" fill="#E5C175" font-size="8.6" font-weight="700" class="txt">TYPESCRIPT</text>
   </g>
   <g>
     <g shape-rendering="crispEdges">
       <rect x="303" y="48" width="274" height="148" fill="#161E2C" stroke="#263346" stroke-width="1"/>
-      <rect x="303" y="48" width="274" height="3" fill="#D4A853"/>
-      <rect x="303" y="48" width="6" height="2" fill="#D4A853"/><rect x="303" y="48" width="2" height="6" fill="#D4A853"/><rect x="571" y="48" width="6" height="2" fill="#D4A853"/><rect x="575" y="48" width="2" height="6" fill="#D4A853"/><rect x="303" y="194" width="6" height="2" fill="#8C6A2B"/><rect x="571" y="194" width="6" height="2" fill="#8C6A2B"/>
-      <rect x="431" y="59" width="136" height="17" fill="#0C1119" stroke="#D4A853" stroke-width="1"/>
-      <rect x="315" y="59" width="4" height="2" fill="#4FA3D1"/>
-<rect x="331" y="59" width="4" height="2" fill="#4FA3D1"/>
-<rect x="315" y="61" width="2" height="2" fill="#4FA3D1"/>
-<rect x="319" y="61" width="12" height="2" fill="#3E9B74"/>
-<rect x="333" y="61" width="2" height="2" fill="#4FA3D1"/>
-<rect x="319" y="63" width="2" height="2" fill="#3E9B74"/>
-<rect x="323" y="63" width="4" height="2" fill="#3E9B74"/>
-<rect x="329" y="63" width="2" height="2" fill="#3E9B74"/>
-<rect x="319" y="65" width="12" height="2" fill="#3E9B74"/>
-<rect x="319" y="67" width="4" height="2" fill="#3E9B74"/>
-<rect x="323" y="67" width="4" height="2" fill="#D4A853"/>
-<rect x="327" y="67" width="4" height="2" fill="#3E9B74"/>
-<rect x="319" y="69" width="12" height="2" fill="#3E9B74"/>
-<rect x="321" y="71" width="8" height="2" fill="#3E9B74"/>
-<rect x="321" y="73" width="2" height="2" fill="#3E9B74"/>
-<rect x="327" y="73" width="2" height="2" fill="#3E9B74"/>
-<rect x="315" y="75" width="2" height="2" fill="#4FA3D1"/>
-<rect x="321" y="75" width="2" height="2" fill="#3E9B74"/>
-<rect x="327" y="75" width="2" height="2" fill="#3E9B74"/>
-<rect x="333" y="75" width="2" height="2" fill="#4FA3D1"/>
-<rect x="315" y="77" width="4" height="2" fill="#4FA3D1"/>
-<rect x="331" y="77" width="4" height="2" fill="#4FA3D1"/>
+      <rect x="303" y="48" width="274" height="3" fill="#4FA3D1"/>
+      <rect x="303" y="48" width="6" height="2" fill="#4FA3D1"/><rect x="303" y="48" width="2" height="6" fill="#4FA3D1"/><rect x="571" y="48" width="6" height="2" fill="#4FA3D1"/><rect x="575" y="48" width="2" height="6" fill="#4FA3D1"/><rect x="303" y="194" width="6" height="2" fill="#8C6A2B"/><rect x="571" y="194" width="6" height="2" fill="#8C6A2B"/>
+      <rect x="447" y="59" width="120" height="17" fill="#0C1119" stroke="#4FA3D1" stroke-width="1"/>
+      <rect x="317" y="59" width="16" height="2" fill="#8C6A2B"/>
+<rect x="315" y="61" width="2" height="2" fill="#8C6A2B"/>
+<rect x="317" y="61" width="16" height="2" fill="#D4A853"/>
+<rect x="333" y="61" width="2" height="2" fill="#8C6A2B"/>
+<rect x="315" y="63" width="2" height="2" fill="#8C6A2B"/>
+<rect x="317" y="63" width="2" height="2" fill="#D4A853"/>
+<rect x="321" y="63" width="8" height="2" fill="#3E9B74"/>
+<rect x="331" y="63" width="2" height="2" fill="#D4A853"/>
+<rect x="333" y="63" width="2" height="2" fill="#8C6A2B"/>
+<rect x="315" y="65" width="2" height="2" fill="#8C6A2B"/>
+<rect x="317" y="65" width="2" height="2" fill="#D4A853"/>
+<rect x="321" y="65" width="8" height="2" fill="#3E9B74"/>
+<rect x="331" y="65" width="2" height="2" fill="#D4A853"/>
+<rect x="333" y="65" width="2" height="2" fill="#8C6A2B"/>
+<rect x="315" y="67" width="2" height="2" fill="#8C6A2B"/>
+<rect x="317" y="67" width="2" height="2" fill="#D4A853"/>
+<rect x="321" y="67" width="8" height="2" fill="#D4A853"/>
+<rect x="331" y="67" width="2" height="2" fill="#D4A853"/>
+<rect x="333" y="67" width="2" height="2" fill="#8C6A2B"/>
+<rect x="317" y="69" width="2" height="2" fill="#8C6A2B"/>
+<rect x="319" y="69" width="2" height="2" fill="#D4A853"/>
+<rect x="323" y="69" width="4" height="2" fill="#D4A853"/>
+<rect x="329" y="69" width="2" height="2" fill="#D4A853"/>
+<rect x="331" y="69" width="2" height="2" fill="#8C6A2B"/>
+<rect x="319" y="71" width="2" height="2" fill="#8C6A2B"/>
+<rect x="321" y="71" width="2" height="2" fill="#D4A853"/>
+<rect x="327" y="71" width="2" height="2" fill="#D4A853"/>
+<rect x="329" y="71" width="2" height="2" fill="#8C6A2B"/>
+<rect x="321" y="73" width="2" height="2" fill="#8C6A2B"/>
+<rect x="323" y="73" width="4" height="2" fill="#D4A853"/>
+<rect x="327" y="73" width="2" height="2" fill="#8C6A2B"/>
+<rect x="323" y="75" width="4" height="2" fill="#8C6A2B"/>
     </g>
-    <text x="499" y="71" fill="#D4A853" font-size="8.4" font-weight="800" text-anchor="middle" class="txt">[LEGENDARY // FLAGSHIP]</text>
-    <text x="315" y="98" fill="#F1F5F9" font-size="12.4" font-weight="800" class="txt">pediatric-bone-age-ai</text>
-    <text x="315" y="122" fill="#CBD5E1" font-size="9.9" font-weight="600" class="txt">Dual-Branch ResNet/EfficientNet Vision</text>
-    <text x="315" y="141" fill="#8696AD" font-size="9.5" class="txt">Pediatric X-Ray Bone Age &amp; Grad-CAM XAI</text>
-    <rect x="315" y="166" width="54" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="321" y="178" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">PYTORCH</text><rect x="375" y="166" width="78" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="381" y="178" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">DUAL-BRANCH</text><rect x="459" y="166" width="72" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="465" y="178" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">MEDICAL-CV</text>
+    <text x="507" y="71" fill="#4FA3D1" font-size="8.4" font-weight="800" text-anchor="middle" class="txt">[FULL-STACK PROJECT]</text>
+    <text x="315" y="98" fill="#F1F5F9" font-size="11.0" font-weight="800" class="txt">public-infra-system-danang</text>
+    <text x="315" y="122" fill="#CBD5E1" font-size="9.9" font-weight="600" class="txt">Da Nang Public Infrastructure System</text>
+    <text x="315" y="141" fill="#8696AD" font-size="9.5" class="txt">Web Platform + Python AI Service Module</text>
+    <rect x="315" y="166" width="48" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="321" y="178" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">PYTHON</text><rect x="369" y="166" width="72" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="375" y="178" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">AI-SERVICE</text><rect x="447" y="166" width="48" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="453" y="178" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">DOCKER</text>
   </g>
   <g>
     <g shape-rendering="crispEdges">
       <rect x="590" y="48" width="274" height="148" fill="#161E2C" stroke="#263346" stroke-width="1"/>
-      <rect x="590" y="48" width="274" height="3" fill="#D4A853"/>
-      <rect x="590" y="48" width="6" height="2" fill="#D4A853"/><rect x="590" y="48" width="2" height="6" fill="#D4A853"/><rect x="858" y="48" width="6" height="2" fill="#D4A853"/><rect x="862" y="48" width="2" height="6" fill="#D4A853"/><rect x="590" y="194" width="6" height="2" fill="#8C6A2B"/><rect x="858" y="194" width="6" height="2" fill="#8C6A2B"/>
-      <rect x="718" y="59" width="136" height="17" fill="#0C1119" stroke="#D4A853" stroke-width="1"/>
-      <rect x="608" y="59" width="8" height="2" fill="#D4A853"/>
-<rect x="604" y="61" width="4" height="2" fill="#D4A853"/>
-<rect x="608" y="61" width="8" height="2" fill="#8C6A2B"/>
-<rect x="616" y="61" width="4" height="2" fill="#D4A853"/>
-<rect x="602" y="63" width="4" height="2" fill="#D4A853"/>
-<rect x="608" y="63" width="8" height="2" fill="#4FA3D1"/>
-<rect x="618" y="63" width="4" height="2" fill="#D4A853"/>
-<rect x="602" y="65" width="2" height="2" fill="#D4A853"/>
-<rect x="608" y="65" width="2" height="2" fill="#4FA3D1"/>
-<rect x="610" y="65" width="4" height="2" fill="#F1F5F9"/>
-<rect x="614" y="65" width="2" height="2" fill="#4FA3D1"/>
-<rect x="620" y="65" width="2" height="2" fill="#D4A853"/>
-<rect x="602" y="67" width="4" height="2" fill="#D4A853"/>
-<rect x="608" y="67" width="8" height="2" fill="#4FA3D1"/>
-<rect x="618" y="67" width="4" height="2" fill="#D4A853"/>
-<rect x="604" y="69" width="4" height="2" fill="#D4A853"/>
-<rect x="608" y="69" width="8" height="2" fill="#8C6A2B"/>
-<rect x="616" y="69" width="4" height="2" fill="#D4A853"/>
-<rect x="608" y="71" width="8" height="2" fill="#D4A853"/>
-<rect x="604" y="73" width="4" height="2" fill="#4FA3D1"/>
-<rect x="610" y="73" width="4" height="2" fill="#D4A853"/>
-<rect x="616" y="73" width="4" height="2" fill="#4FA3D1"/>
-<rect x="602" y="75" width="4" height="2" fill="#4FA3D1"/>
-<rect x="610" y="75" width="4" height="2" fill="#D4A853"/>
-<rect x="618" y="75" width="4" height="2" fill="#4FA3D1"/>
-<rect x="610" y="77" width="4" height="2" fill="#E5C175"/>
+      <rect x="590" y="48" width="274" height="3" fill="#3E9B74"/>
+      <rect x="590" y="48" width="6" height="2" fill="#3E9B74"/><rect x="590" y="48" width="2" height="6" fill="#3E9B74"/><rect x="858" y="48" width="6" height="2" fill="#3E9B74"/><rect x="862" y="48" width="2" height="6" fill="#3E9B74"/><rect x="590" y="194" width="6" height="2" fill="#8C6A2B"/><rect x="858" y="194" width="6" height="2" fill="#8C6A2B"/>
+      <rect x="772" y="59" width="82" height="17" fill="#0C1119" stroke="#3E9B74" stroke-width="1"/>
+      <rect x="606" y="59" width="12" height="2" fill="#4FA3D1"/>
+<rect x="604" y="61" width="4" height="2" fill="#4FA3D1"/>
+<rect x="616" y="61" width="4" height="2" fill="#4FA3D1"/>
+<rect x="604" y="63" width="4" height="2" fill="#4FA3D1"/>
+<rect x="610" y="63" width="4" height="2" fill="#D4A853"/>
+<rect x="616" y="63" width="4" height="2" fill="#4FA3D1"/>
+<rect x="606" y="65" width="12" height="2" fill="#4FA3D1"/>
+<rect x="610" y="67" width="4" height="2" fill="#4FA3D1"/>
+<rect x="610" y="69" width="8" height="2" fill="#4FA3D1"/>
+<rect x="610" y="71" width="4" height="2" fill="#4FA3D1"/>
+<rect x="610" y="73" width="10" height="2" fill="#4FA3D1"/>
+<rect x="610" y="75" width="4" height="2" fill="#4FA3D1"/>
+<rect x="608" y="77" width="8" height="2" fill="#D4A853"/>
     </g>
-    <text x="786" y="71" fill="#D4A853" font-size="8.4" font-weight="800" text-anchor="middle" class="txt">[LEGENDARY // FLAGSHIP]</text>
-    <text x="602" y="98" fill="#F1F5F9" font-size="12.4" font-weight="800" class="txt">agent-platform</text>
-    <text x="602" y="122" fill="#CBD5E1" font-size="9.9" font-weight="600" class="txt">Multi-Flow Project, Learning &amp; SOP</text>
-    <text x="602" y="141" fill="#8696AD" font-size="9.5" class="txt">Autonomous Agent Orchestrator &amp; Gates</text>
-    <rect x="602" y="166" width="84" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="608" y="178" fill="#E5C175" font-size="8.6" font-weight="700" class="txt">ORCHESTRATOR</text><rect x="692" y="166" width="72" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="698" y="178" fill="#E5C175" font-size="8.6" font-weight="700" class="txt">SOP-ENGINE</text><rect x="770" y="166" width="54" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="776" y="178" fill="#E5C175" font-size="8.6" font-weight="700" class="txt">AST-TDD</text>
+    <text x="813" y="71" fill="#3E9B74" font-size="8.4" font-weight="800" text-anchor="middle" class="txt">[BACKEND LAB]</text>
+    <text x="602" y="98" fill="#F1F5F9" font-size="11.0" font-weight="800" class="txt">NestJS-tutorial-clone-medium</text>
+    <text x="602" y="122" fill="#CBD5E1" font-size="9.9" font-weight="600" class="txt">Modular Stateless JWT &amp; TypeORM API</text>
+    <text x="602" y="141" fill="#8696AD" font-size="9.5" class="txt">Clean Subsystem Boundaries &amp; E2E Tests</text>
+    <rect x="602" y="166" width="48" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="608" y="178" fill="#3E9B74" font-size="8.6" font-weight="700" class="txt">NESTJS</text><rect x="656" y="166" width="54" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="662" y="178" fill="#3E9B74" font-size="8.6" font-weight="700" class="txt">TYPEORM</text><rect x="716" y="166" width="54" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="722" y="178" fill="#3E9B74" font-size="8.6" font-weight="700" class="txt">JWT-E2E</text>
   </g>
   <g>
     <g shape-rendering="crispEdges">
@@ -193,106 +190,109 @@
       <rect x="16" y="206" width="274" height="3" fill="#4FA3D1"/>
       <rect x="16" y="206" width="6" height="2" fill="#4FA3D1"/><rect x="16" y="206" width="2" height="6" fill="#4FA3D1"/><rect x="284" y="206" width="6" height="2" fill="#4FA3D1"/><rect x="288" y="206" width="2" height="6" fill="#4FA3D1"/><rect x="16" y="352" width="6" height="2" fill="#8C6A2B"/><rect x="284" y="352" width="6" height="2" fill="#8C6A2B"/>
       <rect x="160" y="217" width="120" height="17" fill="#0C1119" stroke="#4FA3D1" stroke-width="1"/>
-      <rect x="30" y="217" width="16" height="2" fill="#8C6A2B"/>
-<rect x="28" y="219" width="2" height="2" fill="#8C6A2B"/>
-<rect x="30" y="219" width="16" height="2" fill="#D4A853"/>
-<rect x="46" y="219" width="2" height="2" fill="#8C6A2B"/>
-<rect x="28" y="221" width="2" height="2" fill="#8C6A2B"/>
-<rect x="30" y="221" width="2" height="2" fill="#D4A853"/>
-<rect x="34" y="221" width="8" height="2" fill="#3E9B74"/>
-<rect x="44" y="221" width="2" height="2" fill="#D4A853"/>
-<rect x="46" y="221" width="2" height="2" fill="#8C6A2B"/>
-<rect x="28" y="223" width="2" height="2" fill="#8C6A2B"/>
-<rect x="30" y="223" width="2" height="2" fill="#D4A853"/>
-<rect x="34" y="223" width="8" height="2" fill="#3E9B74"/>
-<rect x="44" y="223" width="2" height="2" fill="#D4A853"/>
-<rect x="46" y="223" width="2" height="2" fill="#8C6A2B"/>
-<rect x="28" y="225" width="2" height="2" fill="#8C6A2B"/>
-<rect x="30" y="225" width="2" height="2" fill="#D4A853"/>
-<rect x="34" y="225" width="8" height="2" fill="#D4A853"/>
-<rect x="44" y="225" width="2" height="2" fill="#D4A853"/>
-<rect x="46" y="225" width="2" height="2" fill="#8C6A2B"/>
-<rect x="30" y="227" width="2" height="2" fill="#8C6A2B"/>
-<rect x="32" y="227" width="2" height="2" fill="#D4A853"/>
-<rect x="36" y="227" width="4" height="2" fill="#D4A853"/>
-<rect x="42" y="227" width="2" height="2" fill="#D4A853"/>
-<rect x="44" y="227" width="2" height="2" fill="#8C6A2B"/>
-<rect x="32" y="229" width="2" height="2" fill="#8C6A2B"/>
-<rect x="34" y="229" width="2" height="2" fill="#D4A853"/>
-<rect x="40" y="229" width="2" height="2" fill="#D4A853"/>
-<rect x="42" y="229" width="2" height="2" fill="#8C6A2B"/>
-<rect x="34" y="231" width="2" height="2" fill="#8C6A2B"/>
-<rect x="36" y="231" width="4" height="2" fill="#D4A853"/>
-<rect x="40" y="231" width="2" height="2" fill="#8C6A2B"/>
-<rect x="36" y="233" width="4" height="2" fill="#8C6A2B"/>
+      <rect x="30" y="217" width="16" height="2" fill="#D4A853"/>
+<rect x="28" y="219" width="2" height="2" fill="#D4A853"/>
+<rect x="30" y="219" width="16" height="2" fill="#F1F5F9"/>
+<rect x="46" y="219" width="2" height="2" fill="#D4A853"/>
+<rect x="28" y="221" width="2" height="2" fill="#D4A853"/>
+<rect x="30" y="221" width="2" height="2" fill="#F1F5F9"/>
+<rect x="32" y="221" width="12" height="2" fill="#4FA3D1"/>
+<rect x="44" y="221" width="2" height="2" fill="#F1F5F9"/>
+<rect x="46" y="221" width="2" height="2" fill="#D4A853"/>
+<rect x="28" y="223" width="2" height="2" fill="#D4A853"/>
+<rect x="30" y="223" width="16" height="2" fill="#F1F5F9"/>
+<rect x="46" y="223" width="2" height="2" fill="#D4A853"/>
+<rect x="30" y="225" width="16" height="2" fill="#D4A853"/>
+<rect x="30" y="227" width="16" height="2" fill="#8C6A2B"/>
+<rect x="28" y="229" width="2" height="2" fill="#8C6A2B"/>
+<rect x="30" y="229" width="16" height="2" fill="#F1F5F9"/>
+<rect x="46" y="229" width="2" height="2" fill="#8C6A2B"/>
+<rect x="28" y="231" width="2" height="2" fill="#8C6A2B"/>
+<rect x="30" y="231" width="2" height="2" fill="#F1F5F9"/>
+<rect x="32" y="231" width="12" height="2" fill="#3E9B74"/>
+<rect x="44" y="231" width="2" height="2" fill="#F1F5F9"/>
+<rect x="46" y="231" width="2" height="2" fill="#8C6A2B"/>
+<rect x="30" y="233" width="16" height="2" fill="#8C6A2B"/>
+<rect x="32" y="235" width="12" height="2" fill="#D4A853"/>
     </g>
-    <text x="220" y="229" fill="#4FA3D1" font-size="8.4" font-weight="800" text-anchor="middle" class="txt">[EPIC // ENTERPRISE]</text>
-    <text x="28" y="256" fill="#F1F5F9" font-size="11.4" font-weight="800" class="txt">vietlaw-edtech-enterprise</text>
-    <text x="28" y="280" fill="#CBD5E1" font-size="9.9" font-weight="600" class="txt">Enterprise NestJS + React Full-Stack</text>
-    <text x="28" y="299" fill="#8696AD" font-size="9.5" class="txt">WCAG 2.1 AA, OWASP Hardened &amp; CI/CD</text>
-    <rect x="28" y="324" width="48" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="34" y="336" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">NESTJS</text><rect x="82" y="324" width="42" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="88" y="336" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">REACT</text><rect x="130" y="324" width="54" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="136" y="336" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">WCAG-AA</text>
+    <text x="220" y="229" fill="#4FA3D1" font-size="8.4" font-weight="800" text-anchor="middle" class="txt">[FULL-STACK PROJECT]</text>
+    <text x="28" y="256" fill="#F1F5F9" font-size="12.0" font-weight="800" class="txt">secondhand-marketplace</text>
+    <text x="28" y="280" fill="#CBD5E1" font-size="9.9" font-weight="600" class="txt">Secondhand E-Commerce Web Application</text>
+    <text x="28" y="299" fill="#8696AD" font-size="9.5" class="txt">Product Listing, Search &amp; User Flows</text>
+    <rect x="28" y="324" width="72" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="34" y="336" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">TYPESCRIPT</text><rect x="106" y="324" width="54" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="112" y="336" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">WEB-APP</text><rect x="166" y="324" width="36" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="172" y="336" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">REST</text>
   </g>
   <g>
     <g shape-rendering="crispEdges">
       <rect x="303" y="206" width="274" height="148" fill="#161E2C" stroke="#263346" stroke-width="1"/>
       <rect x="303" y="206" width="274" height="3" fill="#3E9B74"/>
       <rect x="303" y="206" width="6" height="2" fill="#3E9B74"/><rect x="303" y="206" width="2" height="6" fill="#3E9B74"/><rect x="571" y="206" width="6" height="2" fill="#3E9B74"/><rect x="575" y="206" width="2" height="6" fill="#3E9B74"/><rect x="303" y="352" width="6" height="2" fill="#8C6A2B"/><rect x="571" y="352" width="6" height="2" fill="#8C6A2B"/>
-      <rect x="447" y="217" width="120" height="17" fill="#0C1119" stroke="#3E9B74" stroke-width="1"/>
-      <rect x="319" y="217" width="12" height="2" fill="#4FA3D1"/>
-<rect x="317" y="219" width="4" height="2" fill="#4FA3D1"/>
-<rect x="329" y="219" width="4" height="2" fill="#4FA3D1"/>
-<rect x="317" y="221" width="4" height="2" fill="#4FA3D1"/>
-<rect x="323" y="221" width="4" height="2" fill="#D4A853"/>
-<rect x="329" y="221" width="4" height="2" fill="#4FA3D1"/>
-<rect x="319" y="223" width="12" height="2" fill="#4FA3D1"/>
-<rect x="323" y="225" width="4" height="2" fill="#4FA3D1"/>
-<rect x="323" y="227" width="8" height="2" fill="#4FA3D1"/>
-<rect x="323" y="229" width="4" height="2" fill="#4FA3D1"/>
-<rect x="323" y="231" width="10" height="2" fill="#4FA3D1"/>
-<rect x="323" y="233" width="4" height="2" fill="#4FA3D1"/>
-<rect x="321" y="235" width="8" height="2" fill="#D4A853"/>
+      <rect x="490" y="217" width="77" height="17" fill="#0C1119" stroke="#3E9B74" stroke-width="1"/>
+      <rect x="315" y="217" width="4" height="2" fill="#4FA3D1"/>
+<rect x="331" y="217" width="4" height="2" fill="#4FA3D1"/>
+<rect x="315" y="219" width="2" height="2" fill="#4FA3D1"/>
+<rect x="319" y="219" width="12" height="2" fill="#3E9B74"/>
+<rect x="333" y="219" width="2" height="2" fill="#4FA3D1"/>
+<rect x="319" y="221" width="2" height="2" fill="#3E9B74"/>
+<rect x="323" y="221" width="4" height="2" fill="#3E9B74"/>
+<rect x="329" y="221" width="2" height="2" fill="#3E9B74"/>
+<rect x="319" y="223" width="12" height="2" fill="#3E9B74"/>
+<rect x="319" y="225" width="4" height="2" fill="#3E9B74"/>
+<rect x="323" y="225" width="4" height="2" fill="#D4A853"/>
+<rect x="327" y="225" width="4" height="2" fill="#3E9B74"/>
+<rect x="319" y="227" width="12" height="2" fill="#3E9B74"/>
+<rect x="321" y="229" width="8" height="2" fill="#3E9B74"/>
+<rect x="321" y="231" width="2" height="2" fill="#3E9B74"/>
+<rect x="327" y="231" width="2" height="2" fill="#3E9B74"/>
+<rect x="315" y="233" width="2" height="2" fill="#4FA3D1"/>
+<rect x="321" y="233" width="2" height="2" fill="#3E9B74"/>
+<rect x="327" y="233" width="2" height="2" fill="#3E9B74"/>
+<rect x="333" y="233" width="2" height="2" fill="#4FA3D1"/>
+<rect x="315" y="235" width="4" height="2" fill="#4FA3D1"/>
+<rect x="331" y="235" width="4" height="2" fill="#4FA3D1"/>
     </g>
-    <text x="507" y="229" fill="#3E9B74" font-size="8.4" font-weight="800" text-anchor="middle" class="txt">[EPIC // ENTERPRISE]</text>
-    <text x="315" y="256" fill="#F1F5F9" font-size="11.4" font-weight="800" class="txt">NestJS-tutorial-clone-medium</text>
-    <text x="315" y="280" fill="#CBD5E1" font-size="9.9" font-weight="600" class="txt">Modular Stateless JWT &amp; TypeORM API</text>
-    <text x="315" y="299" fill="#8696AD" font-size="9.5" class="txt">Clean Subsystem Boundaries &amp; E2E Suite</text>
-    <rect x="315" y="324" width="90" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="321" y="336" fill="#3E9B74" font-size="8.6" font-weight="700" class="txt">STATELESS-JWT</text><rect x="411" y="324" width="54" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="417" y="336" fill="#3E9B74" font-size="8.6" font-weight="700" class="txt">TYPEORM</text><rect x="471" y="324" width="30" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="477" y="336" fill="#3E9B74" font-size="8.6" font-weight="700" class="txt">E2E</text>
+    <text x="528" y="229" fill="#3E9B74" font-size="8.4" font-weight="800" text-anchor="middle" class="txt">[COURSE PBL]</text>
+    <text x="315" y="256" fill="#F1F5F9" font-size="12.0" font-weight="800" class="txt">PBL_LeafMed</text>
+    <text x="315" y="280" fill="#CBD5E1" font-size="9.9" font-weight="600" class="txt">Plant Leaf Disease Recognition App</text>
+    <text x="315" y="299" fill="#8696AD" font-size="9.5" class="txt">University Project-Based Learning (PBL)</text>
+    <rect x="315" y="324" width="72" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="321" y="336" fill="#3E9B74" font-size="8.6" font-weight="700" class="txt">JAVASCRIPT</text><rect x="393" y="324" width="72" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="399" y="336" fill="#3E9B74" font-size="8.6" font-weight="700" class="txt">VISION-PBL</text><rect x="471" y="324" width="30" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="477" y="336" fill="#3E9B74" font-size="8.6" font-weight="700" class="txt">WEB</text>
   </g>
   <g>
     <g shape-rendering="crispEdges">
       <rect x="590" y="206" width="274" height="148" fill="#161E2C" stroke="#263346" stroke-width="1"/>
-      <rect x="590" y="206" width="274" height="3" fill="#4FA3D1"/>
-      <rect x="590" y="206" width="6" height="2" fill="#4FA3D1"/><rect x="590" y="206" width="2" height="6" fill="#4FA3D1"/><rect x="858" y="206" width="6" height="2" fill="#4FA3D1"/><rect x="862" y="206" width="2" height="6" fill="#4FA3D1"/><rect x="590" y="352" width="6" height="2" fill="#8C6A2B"/><rect x="858" y="352" width="6" height="2" fill="#8C6A2B"/>
-      <rect x="734" y="217" width="120" height="17" fill="#0C1119" stroke="#4FA3D1" stroke-width="1"/>
-      <rect x="604" y="217" width="16" height="2" fill="#D4A853"/>
-<rect x="602" y="219" width="2" height="2" fill="#D4A853"/>
-<rect x="604" y="219" width="16" height="2" fill="#F1F5F9"/>
-<rect x="620" y="219" width="2" height="2" fill="#D4A853"/>
-<rect x="602" y="221" width="2" height="2" fill="#D4A853"/>
-<rect x="604" y="221" width="2" height="2" fill="#F1F5F9"/>
-<rect x="606" y="221" width="12" height="2" fill="#4FA3D1"/>
-<rect x="618" y="221" width="2" height="2" fill="#F1F5F9"/>
-<rect x="620" y="221" width="2" height="2" fill="#D4A853"/>
+      <rect x="590" y="206" width="274" height="3" fill="#D4A853"/>
+      <rect x="590" y="206" width="6" height="2" fill="#D4A853"/><rect x="590" y="206" width="2" height="6" fill="#D4A853"/><rect x="858" y="206" width="6" height="2" fill="#D4A853"/><rect x="862" y="206" width="2" height="6" fill="#D4A853"/><rect x="590" y="352" width="6" height="2" fill="#8C6A2B"/><rect x="858" y="352" width="6" height="2" fill="#8C6A2B"/>
+      <rect x="745" y="217" width="109" height="17" fill="#0C1119" stroke="#D4A853" stroke-width="1"/>
+      <rect x="608" y="217" width="8" height="2" fill="#D4A853"/>
+<rect x="604" y="219" width="4" height="2" fill="#D4A853"/>
+<rect x="608" y="219" width="8" height="2" fill="#8C6A2B"/>
+<rect x="616" y="219" width="4" height="2" fill="#D4A853"/>
+<rect x="602" y="221" width="4" height="2" fill="#D4A853"/>
+<rect x="608" y="221" width="8" height="2" fill="#4FA3D1"/>
+<rect x="618" y="221" width="4" height="2" fill="#D4A853"/>
 <rect x="602" y="223" width="2" height="2" fill="#D4A853"/>
-<rect x="604" y="223" width="16" height="2" fill="#F1F5F9"/>
+<rect x="608" y="223" width="2" height="2" fill="#4FA3D1"/>
+<rect x="610" y="223" width="4" height="2" fill="#F1F5F9"/>
+<rect x="614" y="223" width="2" height="2" fill="#4FA3D1"/>
 <rect x="620" y="223" width="2" height="2" fill="#D4A853"/>
-<rect x="604" y="225" width="16" height="2" fill="#D4A853"/>
-<rect x="604" y="227" width="16" height="2" fill="#8C6A2B"/>
-<rect x="602" y="229" width="2" height="2" fill="#8C6A2B"/>
-<rect x="604" y="229" width="16" height="2" fill="#F1F5F9"/>
-<rect x="620" y="229" width="2" height="2" fill="#8C6A2B"/>
-<rect x="602" y="231" width="2" height="2" fill="#8C6A2B"/>
-<rect x="604" y="231" width="2" height="2" fill="#F1F5F9"/>
-<rect x="606" y="231" width="12" height="2" fill="#3E9B74"/>
-<rect x="618" y="231" width="2" height="2" fill="#F1F5F9"/>
-<rect x="620" y="231" width="2" height="2" fill="#8C6A2B"/>
-<rect x="604" y="233" width="16" height="2" fill="#8C6A2B"/>
-<rect x="606" y="235" width="12" height="2" fill="#D4A853"/>
+<rect x="602" y="225" width="4" height="2" fill="#D4A853"/>
+<rect x="608" y="225" width="8" height="2" fill="#4FA3D1"/>
+<rect x="618" y="225" width="4" height="2" fill="#D4A853"/>
+<rect x="604" y="227" width="4" height="2" fill="#D4A853"/>
+<rect x="608" y="227" width="8" height="2" fill="#8C6A2B"/>
+<rect x="616" y="227" width="4" height="2" fill="#D4A853"/>
+<rect x="608" y="229" width="8" height="2" fill="#D4A853"/>
+<rect x="604" y="231" width="4" height="2" fill="#4FA3D1"/>
+<rect x="610" y="231" width="4" height="2" fill="#D4A853"/>
+<rect x="616" y="231" width="4" height="2" fill="#4FA3D1"/>
+<rect x="602" y="233" width="4" height="2" fill="#4FA3D1"/>
+<rect x="610" y="233" width="4" height="2" fill="#D4A853"/>
+<rect x="618" y="233" width="4" height="2" fill="#4FA3D1"/>
+<rect x="610" y="235" width="4" height="2" fill="#E5C175"/>
     </g>
-    <text x="794" y="229" fill="#4FA3D1" font-size="8.4" font-weight="800" text-anchor="middle" class="txt">[EPIC // ENTERPRISE]</text>
-    <text x="602" y="256" fill="#F1F5F9" font-size="12.4" font-weight="800" class="txt">pldc-tool &amp; sungrid</text>
-    <text x="602" y="280" fill="#CBD5E1" font-size="9.9" font-weight="600" class="txt">Symbolic Legal Corpus Engine &amp; FTS5</text>
-    <text x="602" y="299" fill="#8696AD" font-size="9.5" class="txt">Modern TypeScript, Vite &amp; Tailwind Apps</text>
-    <rect x="602" y="324" width="78" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="608" y="336" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">AST-SANDBOX</text><rect x="686" y="324" width="72" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="692" y="336" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">TYPESCRIPT</text><rect x="764" y="324" width="36" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="770" y="336" fill="#7CC0E5" font-size="8.6" font-weight="700" class="txt">VITE</text>
+    <text x="799" y="229" fill="#D4A853" font-size="8.4" font-weight="800" text-anchor="middle" class="txt">[WEB &amp; STUDY APPS]</text>
+    <text x="602" y="256" fill="#F1F5F9" font-size="11.0" font-weight="800" class="txt">sungrid &amp; Nihongo-renshuu</text>
+    <text x="602" y="280" fill="#CBD5E1" font-size="9.9" font-weight="600" class="txt">Interactive Vite Grid &amp; JLPT N3 App</text>
+    <text x="602" y="299" fill="#8696AD" font-size="9.5" class="txt">Frontend Practice &amp; Spaced Repetition</text>
+    <rect x="602" y="324" width="72" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="608" y="336" fill="#E5C175" font-size="8.6" font-weight="700" class="txt">TYPESCRIPT</text><rect x="680" y="324" width="48" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="686" y="336" fill="#E5C175" font-size="8.6" font-weight="700" class="txt">PYTHON</text><rect x="734" y="324" width="36" height="18" fill="#0C1119" stroke="#263346" stroke-width="1"/><text x="740" y="336" fill="#E5C175" font-size="8.6" font-weight="700" class="txt">VITE</text>
   </g>
 </svg>

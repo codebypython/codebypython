@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import math
 import pathlib
 import sys
 from typing import Any, Dict, List, Optional, Sequence, Tuple
@@ -613,19 +614,60 @@ def _render_sanctum_diorama(x0: int, y0: int) -> str:
     return "\n    ".join(parts)
 
 
+def compute_lifelong_skills(metrics: Dict[str, Any]) -> List[Tuple[str, int, int, str, int, int]]:
+    """Compute honest lifelong-learning skill levels (scale 1..100) from study years + usage.
+
+    Formula:
+      LV = round(6.5 * ln(1 + years_studied) + 2.8 * ln(1 + (domain_commits + domain_days) / 30))
+    Anchored so a 3rd-4th year undergraduate naturally lands around LV.12-LV.22/100,
+    a 40-year veteran lands around LV.45/100, and LV.100 (~10,000 yrs) represents a
+    playful reminder that software engineering mastery is a lifelong quest.
+    """
+    try:
+        as_of = dt.date.fromisoformat(str(metrics.get("updated_at", ""))[:10])
+    except ValueError:
+        as_of = dt.date(2026, 11, 28)
+
+    total_commits = max(0, int(metrics.get("commits", {}).get("total_2025_2026", 0)))
+    active_days = max(0, int(metrics.get("activity", {}).get("active_days", 0)))
+    lang_pct_map: Dict[str, float] = {
+        str(item.get("name", "")): max(0.0, float(item.get("percent", 0.0)))
+        for item in metrics.get("languages", [])
+        if isinstance(item, dict)
+    }
+
+    skill_defs = [
+        ("PYTHON & AI LABS", dt.date(2023, 9, 1), "Python", STEEL_BLUE, 32, 114),
+        ("WEB FRONTEND (JS)", dt.date(2024, 6, 1), "JavaScript", SAGE_EMERALD, 290, 114),
+        ("BACKEND API (TS)", dt.date(2025, 1, 15), "TypeScript", STEEL_BLUE, 32, 142),
+        ("SCRIPTING & OPS", dt.date(2025, 6, 1), "C# / PowerShell", BRASS_GOLD, 290, 142),
+    ]
+
+    results: List[Tuple[str, int, int, str, int, int]] = []
+    for label, start_date, lang_key, color, sx, sy in skill_defs:
+        elapsed_days = max(90, (as_of - start_date).days)
+        years_studied = elapsed_days / 365.25
+        share = lang_pct_map.get(lang_key, 10.0) / 100.0
+        domain_usage = (total_commits + active_days) * share
+        raw_lv = 6.5 * math.log1p(years_studied) + 2.8 * math.log1p(domain_usage / 30.0)
+        lv = max(1, min(99, round(raw_lv)))
+        lit_pips = max(1, min(12, round((lv / 100.0) * 12)))
+        results.append((label, lit_pips, lv, color, sx, sy))
+
+    return results
+
+
 def generate_hero_svg(metrics: Dict[str, Any]) -> str:
-    """Render `assets/hero-pixel-rpg.svg` (880x284) with Dual-Label Class Header, Stat Sheet & Sanctum Diorama."""
+    """Render `assets/hero-pixel-rpg.svg` (880x284) with Undergrad Identity, Lifelong LV Bars & Sanctum Diorama."""
     width, height = 880, 284
     location = esc(metrics["location"])
+    repos = metrics["repositories"]
+    pub_cnt = int(repos.get("public", 0))
+    priv_cnt = int(repos.get("private", 0))
     scene_svg = _render_sanctum_diorama(x0=556, y0=22)
 
-    # 2x2 Pixel RPG Character Competency Stat Bars inside left dossier
-    stat_specs = [
-        ("HYBRID LEGAL RAG", 11, 94, STEEL_BLUE, 32, 114),
-        ("MEDICAL VISION AI", 11, 92, SAGE_EMERALD, 290, 114),
-        ("MODULAR BACKEND", 11, 93, STEEL_BLUE, 32, 142),
-        ("AGENT & AST-TDD", 12, 96, BRASS_GOLD, 290, 142),
-    ]
+    # 2x2 Pixel RPG Lifelong-Learning Competency Bars (scale / 100)
+    stat_specs = compute_lifelong_skills(metrics)
     stat_svg: List[str] = []
     for label, lit_pips, score, color, sx, sy in stat_specs:
         pips: List[str] = []
@@ -639,17 +681,18 @@ def generate_hero_svg(metrics: Dict[str, Any]) -> str:
             pips.append(
                 f'<rect x="{sx + p_idx * 9}" y="{sy + 6}" width="7" height="7" fill="{p_fill}"/>'
             )
+        bar_w = max(2, round(120 * (score / 100.0)))
         stat_svg.append(
-            f'<text x="{sx}" y="{sy + 1}" fill="{TEXT_SECONDARY}" font-size="8.8" font-weight="700" class="txt">{esc(label)}</text>'
-            f'<text x="{sx + 236}" y="{sy + 1}" fill="{BRASS_GOLD}" font-size="8.8" font-weight="800" text-anchor="end" class="txt">LV.{score}</text>'
+            f'<text x="{sx}" y="{sy + 1}" fill="{TEXT_SECONDARY}" font-size="8.6" font-weight="700" class="txt">{esc(label)}</text>'
+            f'<text x="{sx + 236}" y="{sy + 1}" fill="{BRASS_GOLD}" font-size="8.4" font-weight="800" text-anchor="end" class="txt">LV.{score:02d}/100</text>'
             f'<g shape-rendering="crispEdges">{"".join(pips)}'
             f'<rect x="{sx + 114}" y="{sy + 6}" width="122" height="7" fill="#131B28" stroke="{STEEL_SUBTLE}" stroke-width="1"/>'
-            f'<rect x="{sx + 115}" y="{sy + 7}" width="{round(120 * (score / 100.0))}" height="5" fill="{color}"/>'
+            f'<rect x="{sx + 115}" y="{sy + 7}" width="{bar_w}" height="5" fill="{color}"/>'
             f'</g>'
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Nguyen Trung Kien (@codebypython) - Tactical Pixel RPG Engineer Dossier">
-  <title>NGUYEN TRUNG KIEN // @CODEBYPYTHON - AI &amp; Backend Systems Architect</title>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Nguyen Trung Kien (@codebypython) - IT Undergraduate (DUT) Software Engineering Overview">
+  <title>NGUYEN TRUNG KIEN // @CODEBYPYTHON - IT Undergraduate (DUT) // Software Engineering Track</title>
   <style>
     {shared_rpg_css()}
   </style>
@@ -679,7 +722,7 @@ def generate_hero_svg(metrics: Dict[str, Any]) -> str:
     <rect x="26" y="100" width="3" height="66" fill="{BRASS_GOLD}"/>
     <rect x="278" y="106" width="1" height="54" fill="{STEEL_SUBTLE}"/>
 
-    <!-- Executive Verification Console -->
+    <!-- Console Readout Box -->
     <rect x="26" y="174" width="512" height="82" fill="#090D14" stroke="{STEEL_BORDER}" stroke-width="1"/>
     <rect x="26" y="174" width="512" height="18" fill="#111826"/>
     <rect x="34" y="180" width="6" height="6" fill="{BRASS_GOLD}"/>
@@ -687,29 +730,29 @@ def generate_hero_svg(metrics: Dict[str, Any]) -> str:
     <rect x="54" y="180" width="6" height="6" fill="{SAGE_EMERALD}"/>
     <rect x="26" y="174" width="3" height="82" fill="{STEEL_BLUE}"/>
     <!-- Calm Blinking Block Cursor -->
-    <rect x="430" y="236" width="7" height="11" fill="{BRASS_BRIGHT}" class="cursor-blink"/>
+    <rect x="478" y="236" width="7" height="11" fill="{BRASS_BRIGHT}" class="cursor-blink"/>
   </g>
 
   <!-- Crisp Typography Layer -->
-  <text x="46" y="34" fill="{SAGE_EMERALD}" font-size="10.2" font-weight="700" letter-spacing="0.5" class="txt">[ACTIVE :: {location}]</text>
-  <text x="480" y="34" fill="{TEXT_MUTED}" font-size="9.5" font-weight="700" text-anchor="end" class="txt">DOSSIER // REV.2026</text>
+  <text x="46" y="34" fill="{SAGE_EMERALD}" font-size="10.2" font-weight="700" letter-spacing="0.5" class="txt">[STUDENT :: {location}]</text>
+  <text x="480" y="34" fill="{TEXT_MUTED}" font-size="9.5" font-weight="700" text-anchor="end" class="txt">YEAR 3-4 // K23-DUT</text>
 
-  <!-- Dual-Label RPG Class Prefix + Executive Identity -->
-  <text x="28" y="59" fill="{BRASS_GOLD}" font-size="10.2" font-weight="800" letter-spacing="0.8" class="txt">[CLASS: AI &amp; BACKEND ARCHITECT] <tspan fill="{TEXT_MUTED}">// PRODUCTION SYSTEMS ENGINEERING</tspan></text>
+  <!-- Honest Student Prefix + Track -->
+  <text x="28" y="59" fill="{BRASS_GOLD}" font-size="9.6" font-weight="800" letter-spacing="0.5" class="txt">IT UNDERGRADUATE (DUT) <tspan fill="{TEXT_MUTED}">// SOFTWARE ENGINEERING TRACK</tspan></text>
 
   <text x="30" y="83" fill="#05070B" font-size="20.5" font-weight="800" letter-spacing="0.4" class="txt">NGUYEN TRUNG KIEN // @CODEBYPYTHON</text>
   <text x="28" y="81" fill="{TEXT_PRIMARY}" font-size="20.5" font-weight="800" letter-spacing="0.4" class="txt">NGUYEN TRUNG KIEN <tspan fill="{BRASS_GOLD}">//</tspan> <tspan fill="{STEEL_BLUE}">@CODEBYPYTHON</tspan></text>
 
-  <!-- 2x2 Competency Stat Bars -->
+  <!-- 2x2 Lifelong-Learning Competency Bars -->
   {"".join(stat_svg)}
 
   <!-- Console Readout -->
-  <text x="68" y="186" fill="{TEXT_MUTED}" font-size="9.4" font-weight="600" class="txt">kien@dut-architect-sanctum:~/systems</text>
-  <text x="36" y="208" fill="{STEEL_BLUE}" font-size="10.0" font-weight="600" class="txt">$ ./verify_stack --rag=fts5-faiss --cv=dual-branch --api=nestjs-jwt</text>
-  <text x="36" y="226" fill="{TEXT_SECONDARY}" font-size="10.0" class="txt"><tspan fill="{SAGE_EMERALD}" font-weight="700">[OK]</tspan> 65 REPOSITORIES SYNCED // ZERO-HALLUCINATION AST-TDD</text>
-  <text x="36" y="245" fill="{BRASS_GOLD}" font-size="10.0" font-weight="600" class="txt">$ inspect --profile=@codebypython --tier=enterprise-ready</text>
+  <text x="68" y="186" fill="{TEXT_MUTED}" font-size="9.2" font-weight="600" class="txt">kien@dut-k23-study:~/lifelong-learning</text>
+  <text x="36" y="208" fill="{STEEL_BLUE}" font-size="9.6" font-weight="600" class="txt">$ calc_lv --scale=100 --curve=ln(years_studied)+ln(usage)</text>
+  <text x="36" y="226" fill="{TEXT_SECONDARY}" font-size="9.6" class="txt"><tspan fill="{SAGE_EMERALD}" font-weight="700">[NOTE]</tspan> LV.100 ~= 10,000 YRS // LEARNING NEVER ENDS</text>
+  <text x="36" y="245" fill="{BRASS_GOLD}" font-size="9.6" font-weight="600" class="txt">$ sync_hub --public={pub_cnt} --private={priv_cnt} --track=intern-fresher</text>
 
-  <!-- Right Pixel-Art Architect's Sanctum Viewport -->
+  <!-- Right Pixel-Art Study Desk Viewport -->
   <g shape-rendering="crispEdges">
     <rect x="554" y="20" width="308" height="244" fill="#070A10" stroke="{BRASS_DEEP}" stroke-width="2"/>
     {scene_svg}
@@ -980,70 +1023,70 @@ QUEST_SPRITES: Dict[str, Tuple[str, ...]] = {
 
 
 def generate_featured_quests_svg(metrics: Dict[str, Any]) -> str:
-    """Render `assets/featured-quests-pixel-rpg.svg` (880x368) with Dual-Label Flagship Cards."""
+    """Render `assets/featured-quests-pixel-rpg.svg` (880x368) with Honest Student Project Cards."""
     _ = metrics
     width, height = 880, 368
 
     quests = [
         {
-            "title": "VietLawAssist",
-            "badge": "[LEGENDARY // FLAGSHIP]",
+            "title": "vietlaw-edtech-enterprise",
+            "badge": "[FULL-STACK PROJECT]",
             "accent": BRASS_GOLD,
             "tag_color": BRASS_BRIGHT,
             "sprite": "scales",
-            "line1": "Hybrid BM25 + Dense Vector Legal RAG",
-            "line2": "SQLite FTS5, PhoBERT FAISS & Local LLM",
-            "tags": ["FASTAPI", "FTS5+FAISS", "QLORA"],
+            "line1": "Legal EdTech Web App (NestJS + React)",
+            "line2": "Accessible WCAG 2.1 AA UI & CI Checks",
+            "tags": ["NESTJS", "REACT", "TYPESCRIPT"],
         },
         {
-            "title": "pediatric-bone-age-ai",
-            "badge": "[LEGENDARY // FLAGSHIP]",
-            "accent": BRASS_GOLD,
-            "tag_color": STEEL_ICE,
-            "sprite": "xray",
-            "line1": "Dual-Branch ResNet/EfficientNet Vision",
-            "line2": "Pediatric X-Ray Bone Age & Grad-CAM XAI",
-            "tags": ["PYTORCH", "DUAL-BRANCH", "MEDICAL-CV"],
-        },
-        {
-            "title": "agent-platform",
-            "badge": "[LEGENDARY // FLAGSHIP]",
-            "accent": BRASS_GOLD,
-            "tag_color": BRASS_BRIGHT,
-            "sprite": "agent",
-            "line1": "Multi-Flow Project, Learning & SOP",
-            "line2": "Autonomous Agent Orchestrator & Gates",
-            "tags": ["ORCHESTRATOR", "SOP-ENGINE", "AST-TDD"],
-        },
-        {
-            "title": "vietlaw-edtech-enterprise",
-            "badge": "[EPIC // ENTERPRISE]",
+            "title": "public-infra-system-danang",
+            "badge": "[FULL-STACK PROJECT]",
             "accent": STEEL_BLUE,
             "tag_color": STEEL_ICE,
             "sprite": "shield",
-            "line1": "Enterprise NestJS + React Full-Stack",
-            "line2": "WCAG 2.1 AA, OWASP Hardened & CI/CD",
-            "tags": ["NESTJS", "REACT", "WCAG-AA"],
+            "line1": "Da Nang Public Infrastructure System",
+            "line2": "Web Platform + Python AI Service Module",
+            "tags": ["PYTHON", "AI-SERVICE", "DOCKER"],
         },
         {
             "title": "NestJS-tutorial-clone-medium",
-            "badge": "[EPIC // ENTERPRISE]",
+            "badge": "[BACKEND LAB]",
             "accent": SAGE_EMERALD,
             "tag_color": SAGE_EMERALD,
             "sprite": "jwt",
             "line1": "Modular Stateless JWT & TypeORM API",
-            "line2": "Clean Subsystem Boundaries & E2E Suite",
-            "tags": ["STATELESS-JWT", "TYPEORM", "E2E"],
+            "line2": "Clean Subsystem Boundaries & E2E Tests",
+            "tags": ["NESTJS", "TYPEORM", "JWT-E2E"],
         },
         {
-            "title": "pldc-tool & sungrid",
-            "badge": "[EPIC // ENTERPRISE]",
+            "title": "secondhand-marketplace",
+            "badge": "[FULL-STACK PROJECT]",
             "accent": STEEL_BLUE,
             "tag_color": STEEL_ICE,
             "sprite": "corpus",
-            "line1": "Symbolic Legal Corpus Engine & FTS5",
-            "line2": "Modern TypeScript, Vite & Tailwind Apps",
-            "tags": ["AST-SANDBOX", "TYPESCRIPT", "VITE"],
+            "line1": "Secondhand E-Commerce Web Application",
+            "line2": "Product Listing, Search & User Flows",
+            "tags": ["TYPESCRIPT", "WEB-APP", "REST"],
+        },
+        {
+            "title": "PBL_LeafMed",
+            "badge": "[COURSE PBL]",
+            "accent": SAGE_EMERALD,
+            "tag_color": SAGE_EMERALD,
+            "sprite": "xray",
+            "line1": "Plant Leaf Disease Recognition App",
+            "line2": "University Project-Based Learning (PBL)",
+            "tags": ["JAVASCRIPT", "VISION-PBL", "WEB"],
+        },
+        {
+            "title": "sungrid & Nihongo-renshuu",
+            "badge": "[WEB & STUDY APPS]",
+            "accent": BRASS_GOLD,
+            "tag_color": BRASS_BRIGHT,
+            "sprite": "agent",
+            "line1": "Interactive Vite Grid & JLPT N3 App",
+            "line2": "Frontend Practice & Spaced Repetition",
+            "tags": ["TYPESCRIPT", "PYTHON", "VITE"],
         },
     ]
 
@@ -1074,7 +1117,7 @@ def generate_featured_quests_svg(metrics: Dict[str, Any]) -> str:
         badge_text = q["badge"]
         b_w = round(len(badge_text) * 5.4) + 12
         bx = cx + card_w - b_w - 10
-        q_title_size = "11.4" if len(q["title"]) > 22 else "12.4"
+        q_title_size = "11.0" if len(q["title"]) > 22 else "12.0"
 
         cards_svg.append(
             f"""
@@ -1094,8 +1137,8 @@ def generate_featured_quests_svg(metrics: Dict[str, Any]) -> str:
   </g>"""
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Quest Log - Flagship Production Systems">
-  <title>QUEST LOG // FLAGSHIP SYSTEMS</title>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Project Log - Public Repositories">
+  <title>PROJECT LOG // PUBLIC REPOSITORIES</title>
   <style>
     {shared_rpg_css()}
   </style>
@@ -1107,8 +1150,8 @@ def generate_featured_quests_svg(metrics: Dict[str, Any]) -> str:
     <rect x="24" y="22" width="8" height="8" fill="{BRASS_GOLD}"/>
     <rect x="36" y="24" width="4" height="4" fill="{SAGE_EMERALD}"/>
   </g>
-  <text x="48" y="30" fill="{BRASS_GOLD}" font-size="11.2" font-weight="800" letter-spacing="0.5" class="txt">QUEST LOG <tspan fill="{TEXT_MUTED}">//</tspan> <tspan fill="{TEXT_PRIMARY}">FLAGSHIP SYSTEMS</tspan></text>
-  <text x="852" y="30" fill="{BRASS_GOLD}" font-size="9.8" font-weight="700" text-anchor="end" class="txt">[3 LEGENDARY // 3 EPIC]</text>
+  <text x="48" y="30" fill="{BRASS_GOLD}" font-size="11.2" font-weight="800" letter-spacing="0.5" class="txt">PROJECT LOG <tspan fill="{TEXT_MUTED}">//</tspan> <tspan fill="{TEXT_PRIMARY}">PUBLIC REPOSITORIES</tspan></text>
+  <text x="852" y="30" fill="{BRASS_GOLD}" font-size="9.8" font-weight="700" text-anchor="end" class="txt">[FULL-STACK // BACKEND LAB // PBL]</text>
   {"".join(cards_svg)}
 </svg>
 """
@@ -1258,8 +1301,8 @@ def generate_tech_arsenal_svg(metrics: Dict[str, Any]) -> str:
     <rect x="16" y="14" width="848" height="22" fill="{OBSIDIAN_HEADER}" stroke="{STEEL_BORDER}" stroke-width="1"/>
     <rect x="24" y="21" width="8" height="8" fill="{BRASS_GOLD}"/>
   </g>
-  <text x="40" y="29" fill="{BRASS_GOLD}" font-size="11.2" font-weight="800" letter-spacing="0.5" class="txt">EQUIPPED ARSENAL <tspan fill="{TEXT_MUTED}">//</tspan> <tspan fill="{TEXT_PRIMARY}">CORE TECH STACK</tspan></text>
-  <text x="852" y="29" fill="{SAGE_EMERALD}" font-size="9.6" font-weight="700" text-anchor="end" class="txt">[8 PRODUCTION MODULES VERIFIED]</text>
+  <text x="40" y="29" fill="{BRASS_GOLD}" font-size="11.2" font-weight="800" letter-spacing="0.5" class="txt">TECH STACK <tspan fill="{TEXT_MUTED}">//</tspan> <tspan fill="{TEXT_PRIMARY}">TOOLS IN PRACTICE</tspan></text>
+  <text x="852" y="29" fill="{SAGE_EMERALD}" font-size="9.6" font-weight="700" text-anchor="end" class="txt">[COURSEWORK &amp; LAB STACK]</text>
 
   <!-- Calm Brass & Steel Architecture Bus Conduit -->
   <g shape-rendering="crispEdges">

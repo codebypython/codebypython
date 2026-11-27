@@ -100,13 +100,13 @@
 <rect x="40" y="66" width="4" height="2" fill="#D4A853"/>
 <rect x="30" y="68" width="12" height="2" fill="#D4A853"/>
 <rect x="32" y="70" width="8" height="2" fill="#D4A853"/>
-    <rect x="28" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="38" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="48" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="58" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="68" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="78" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="88" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="98" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="108" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="118" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="128" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="138" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="148" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="158" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="168" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="178" y="134" width="8" height="10" fill="#8C6A2B"/>
+    <rect x="28" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="38" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="48" y="134" width="8" height="10" fill="#4FA3D1"/><rect x="58" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="68" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="78" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="88" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="98" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="108" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="118" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="128" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="138" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="148" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="158" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="168" y="134" width="8" height="10" fill="#8C6A2B"/><rect x="178" y="134" width="8" height="10" fill="#8C6A2B"/>
   </g>
   <text x="50" y="68" fill="#4FA3D1" font-size="10.2" font-weight="800" class="txt">REPOSITORY INDEX</text>
   <text x="28" y="108" fill="#F1F5F9" font-size="28" font-weight="800" class="txt">65</text>
   <text x="28" y="124" fill="#8696AD" font-size="9.4" font-weight="700" class="txt">OWNED REPOSITORIES</text>
-  <text x="28" y="164" fill="#4FA3D1" font-size="10" font-weight="700" class="txt">PUBLIC: 43</text>
-  <text x="28" y="180" fill="#D4A853" font-size="10" font-weight="700" class="txt">PRIVATE: 22</text>
+  <text x="28" y="164" fill="#4FA3D1" font-size="10" font-weight="700" class="txt">PUBLIC: 11</text>
+  <text x="28" y="180" fill="#D4A853" font-size="10" font-weight="700" class="txt">PRIVATE: 54</text>
 
   <!-- Panel 2: 2025-2026 Commits -->
   <g shape-rendering="crispEdges">

@@ -5,8 +5,8 @@
   "updated_at": "2026-11-28",
   "source": "github_graphql_viewer",
   "repositories": {
-    "public": 43,
-    "private": 22,
+    "public": 11,
+    "private": 54,
     "total": 65
   },
   "commits": {
@@ -1900,12 +1900,12 @@
       },
       {
         "date": "2026-11-27",
-        "count": 16,
+        "count": 14,
         "future": false
       },
       {
         "date": "2026-11-28",
-        "count": 37,
+        "count": 39,
         "future": false
       }
     ]
