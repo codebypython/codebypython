@@ -80,7 +80,7 @@
     <rect x="36" y="24" width="4" height="4" fill="#4FA3D1"/>
   </g>
   <text x="48" y="30" fill="#D4A853" font-size="11.2" font-weight="800" letter-spacing="0.5" class="txt">EXP TELEMETRY <tspan fill="#8696AD">//</tspan> <tspan fill="#F1F5F9">ENGINEERING METRICS</tspan></text>
-  <text x="852" y="30" fill="#8696AD" font-size="9.8" font-weight="700" text-anchor="end" class="txt">[VERIFIED SYNC :: 2026-11-29]</text>
+  <text x="852" y="30" fill="#8696AD" font-size="9.8" font-weight="700" text-anchor="end" class="txt">[VERIFIED SYNC :: 2026-11-30]</text>
 
   <!-- Panel 1: Repositories -->
   <g shape-rendering="crispEdges">
@@ -154,8 +154,8 @@
   </g>
   <text x="458" y="68" fill="#D4A853" font-size="10.2" font-weight="800" class="txt">CADENCE &amp; STREAK</text>
   <text x="436" y="108" fill="#F1F5F9" font-size="28" font-weight="800" class="txt">353D</text>
-  <text x="436" y="124" fill="#8696AD" font-size="9.4" font-weight="700" class="txt">CONSISTENCY :: 83.1%</text>
-  <text x="436" y="164" fill="#E5C175" font-size="10" font-weight="700" class="txt">CURRENT STREAK: 28D</text>
+  <text x="436" y="124" fill="#8696AD" font-size="9.4" font-weight="700" class="txt">CONSISTENCY :: 82.9%</text>
+  <text x="436" y="164" fill="#E5C175" font-size="10" font-weight="700" class="txt">CURRENT STREAK: 0D</text>
   <text x="436" y="180" fill="#4FA3D1" font-size="10" font-weight="700" class="txt">LONGEST STREAK: 28D</text>
 
   <!-- Panel 4: Language Distribution -->
