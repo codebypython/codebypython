@@ -2,44 +2,44 @@
   "username": "codebypython",
   "display_name": "NGUYEN TRUNG KIEN",
   "location": "DA NANG, VN // DUT",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "source": "github_graphql_user",
   "repositories": {
-    "public": 12,
+    "public": 14,
     "private": 0,
-    "total": 12
+    "total": 14
   },
   "commits": {
     "year_2025": 341,
-    "year_2026": 1412,
-    "total_2025_2026": 1753
+    "year_2026": 1425,
+    "total_2025_2026": 1766
   },
   "activity": {
-    "active_days": 368,
-    "current_streak": 0,
+    "active_days": 370,
+    "current_streak": 2,
     "longest_streak": 46,
-    "window_days": 443,
-    "consistency_pct": 83.1
+    "window_days": 444,
+    "consistency_pct": 83.3
   },
   "languages": [
     {
       "name": "Python",
-      "percent": 45.0,
+      "percent": 40.0,
       "color": "#4FA3D1"
     },
     {
       "name": "TypeScript",
-      "percent": 32.1,
+      "percent": 40.2,
       "color": "#D4A853"
     },
     {
       "name": "JavaScript",
-      "percent": 20.9,
+      "percent": 18.1,
       "color": "#3E9B74"
     },
     {
       "name": "C# / PowerShell",
-      "percent": 2.0,
+      "percent": 1.7,
       "color": "#94A3B8"
     },
     {
@@ -50,8 +50,8 @@
   ],
   "contributions": {
     "range_start": "2025-12-14",
-    "range_end": "2026-12-17",
-    "total_last_53_weeks": 1484,
+    "range_end": "2026-12-18",
+    "total_last_53_weeks": 1497,
     "calendar": [
       {
         "date": "2025-12-14",
@@ -1895,13 +1895,13 @@
       },
       {
         "date": "2026-12-17",
-        "count": 0,
+        "count": 12,
         "future": false
       },
       {
         "date": "2026-12-18",
-        "count": 0,
-        "future": true
+        "count": 1,
+        "future": false
       },
       {
         "date": "2026-12-19",
