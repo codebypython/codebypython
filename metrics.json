@@ -2,7 +2,7 @@
   "username": "codebypython",
   "display_name": "NGUYEN TRUNG KIEN",
   "location": "DA NANG, VN // DUT",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "source": "github_graphql_user",
   "repositories": {
     "public": 12,
@@ -16,10 +16,10 @@
   },
   "activity": {
     "active_days": 368,
-    "current_streak": 4,
+    "current_streak": 0,
     "longest_streak": 46,
-    "window_days": 442,
-    "consistency_pct": 83.3
+    "window_days": 443,
+    "consistency_pct": 83.1
   },
   "languages": [
     {
@@ -50,7 +50,7 @@
   ],
   "contributions": {
     "range_start": "2025-12-14",
-    "range_end": "2026-12-16",
+    "range_end": "2026-12-17",
     "total_last_53_weeks": 1484,
     "calendar": [
       {
@@ -1896,7 +1896,7 @@
       {
         "date": "2026-12-17",
         "count": 0,
-        "future": true
+        "future": false
       },
       {
         "date": "2026-12-18",
