@@ -2,7 +2,7 @@
   "username": "codebypython",
   "display_name": "NGUYEN TRUNG KIEN",
   "location": "DA NANG, VN // DUT",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "source": "github_graphql_user",
   "repositories": {
     "public": 14,
@@ -16,10 +16,10 @@
   },
   "activity": {
     "active_days": 370,
-    "current_streak": 2,
+    "current_streak": 0,
     "longest_streak": 46,
-    "window_days": 445,
-    "consistency_pct": 83.1
+    "window_days": 446,
+    "consistency_pct": 83.0
   },
   "languages": [
     {
@@ -49,45 +49,10 @@
     }
   ],
   "contributions": {
-    "range_start": "2025-12-14",
-    "range_end": "2026-12-19",
-    "total_last_53_weeks": 1505,
+    "range_start": "2025-12-21",
+    "range_end": "2026-12-20",
+    "total_last_53_weeks": 1474,
     "calendar": [
-      {
-        "date": "2025-12-14",
-        "count": 0,
-        "future": false
-      },
-      {
-        "date": "2025-12-15",
-        "count": 3,
-        "future": false
-      },
-      {
-        "date": "2025-12-16",
-        "count": 3,
-        "future": false
-      },
-      {
-        "date": "2025-12-17",
-        "count": 4,
-        "future": false
-      },
-      {
-        "date": "2025-12-18",
-        "count": 4,
-        "future": false
-      },
-      {
-        "date": "2025-12-19",
-        "count": 3,
-        "future": false
-      },
-      {
-        "date": "2025-12-20",
-        "count": 14,
-        "future": false
-      },
       {
         "date": "2025-12-21",
         "count": 0,
@@ -1907,6 +1872,41 @@
         "date": "2026-12-19",
         "count": 0,
         "future": false
+      },
+      {
+        "date": "2026-12-20",
+        "count": 0,
+        "future": false
+      },
+      {
+        "date": "2026-12-21",
+        "count": 0,
+        "future": true
+      },
+      {
+        "date": "2026-12-22",
+        "count": 0,
+        "future": true
+      },
+      {
+        "date": "2026-12-23",
+        "count": 0,
+        "future": true
+      },
+      {
+        "date": "2026-12-24",
+        "count": 0,
+        "future": true
+      },
+      {
+        "date": "2026-12-25",
+        "count": 0,
+        "future": true
+      },
+      {
+        "date": "2026-12-26",
+        "count": 0,
+        "future": true
       }
     ]
   }
