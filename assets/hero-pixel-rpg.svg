@@ -125,7 +125,7 @@
   <text x="68" y="186" fill="#8696AD" font-size="9.2" font-weight="600" class="txt">kien@dut-k23-study:~/lifelong-learning</text>
   <text x="36" y="208" fill="#4FA3D1" font-size="9.6" font-weight="600" class="txt">$ calc_lv --scale=100 --curve=ln(years_studied)+ln(usage)</text>
   <text x="36" y="226" fill="#CBD5E1" font-size="9.6" class="txt"><tspan fill="#3E9B74" font-weight="700">[NOTE]</tspan> LV.100 ~= 10,000 YRS // LEARNING NEVER ENDS</text>
-  <text x="36" y="245" fill="#D4A853" font-size="9.6" font-weight="600" class="txt">$ sync_hub --public=14 --private=0 --track=intern-fresher</text>
+  <text x="36" y="245" fill="#D4A853" font-size="9.6" font-weight="600" class="txt">$ sync_hub --public=15 --private=0 --track=intern-fresher</text>
 
   <!-- Right Pixel-Art Study Desk Viewport -->
   <g shape-rendering="crispEdges">
